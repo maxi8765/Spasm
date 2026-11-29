@@ -1,5 +1,6 @@
 /data/*
   Cache-Control: public, max-age=86400
+  Access-Control-Allow-Origin: *
 /
   Cache-Control: no-cache
 /index.html
