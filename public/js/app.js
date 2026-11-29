@@ -1,9 +1,9 @@
-import { createEngine, TRAITS, ENNEA, SEXTYPE } from './engine.js';
-import { HELP, HELP_I18N } from './help.js';
-import { getLang, setLang, tr, startTranslating, LANGS } from './i18n.js';
-import { ICON } from './icons.js';
-import { shareCard } from './share.js';
-import { STYLES as TATTOO, loadFonts as loadTattooFonts, draw as drawTattoo, pngBlob as tattooPng } from './tattoo.js';
+import { createEngine, TRAITS, ENNEA, SEXTYPE } from './engine.js?r=67';
+import { HELP, HELP_I18N } from './help.js?r=67';
+import { getLang, setLang, tr, startTranslating, LANGS } from './i18n.js?r=67';
+import { ICON } from './icons.js?r=67';
+import { shareCard } from './share.js?r=67';
+import { STYLES as TATTOO, loadFonts as loadTattooFonts, draw as drawTattoo, pngBlob as tattooPng } from './tattoo.js?r=67';
 
 const $ = (sel, root = document) => root.querySelector(sel);
 const view = $('#view');
@@ -1355,7 +1355,7 @@ boot().catch(() => { view.innerHTML = '<p class="loading">Could not load SPASM. 
 // ---------- updates ----------
 // Installed copies check for a new release whenever they're opened or brought back to the front.
 // Run scripts/bump_version.py on each release; it updates APP_VERSION, version.json and the cache name together.
-const APP_VERSION = 66;
+const APP_VERSION = 67;
 let updateShown = false;
 function showUpdate() {
   if (updateShown) return;

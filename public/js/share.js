@@ -1,5 +1,5 @@
 // Builds a shareable 1080x1350 PNG card for a result, then shares it.
-import { tr } from './i18n.js';
+import { tr } from './i18n.js?r=67';
 const W = 1080, PAD = 80;
 const SITE = 'spasm.pro';
 let logoImg = null;
