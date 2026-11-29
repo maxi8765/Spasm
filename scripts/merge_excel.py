@@ -33,6 +33,7 @@ app = {key(n['g'], n['n']): n for n in data['names']}
 wb = openpyxl.load_workbook(sys.argv[1], read_only=True)
 rep = collections.defaultdict(list)
 seen = set()
+pending = {}
 rows = [r for r in wb['Sheet1'].iter_rows(min_row=2, values_only=True)]
 appnames = {(n['g'], n['n'].lower()) for n in data['names']}
 def exact(r):
@@ -63,10 +64,28 @@ for r in rows:
         if c in ('a', 'z') and c != n['c'] and (g, re.sub(r'[^a-z]', '', name.lower())) not in KEEP_CAT:
             rep['common/unusual'].append(f"{label} {n['c']} -> {c}"); n['c'] = c
     else:
-        if not d: rep['new, skipped: no description'].append(f'{name} ({g})'); continue
+        if not d:
+            if valid(t): pending[k] = {'t': t, 'c': c if c in ('a', 'z') else 'z'}
+            rep['new, no description in workbook'].append(f'{name} ({g})'); continue
         if not valid(t): rep['new, skipped: scores missing or out of range'].append(f'{name} ({g}) {t}'); continue
         n = {'n': name, 'g': g, 'd': d, 'c': c if c in ('a', 'z') else 'z', 'e': ennea(sum(t)), 's': t[3], 't': t}
         data['names'].append(n); app[k] = n; rep['new'].append(f'{name} ({g})')
+# gap fills: guessed descriptions and fixed scores, kept in data/gapfills.json
+GAPS = json.load(open(os.path.join(ROOT, 'data', 'gapfills.json'), encoding='utf-8'))
+for gk, fix in GAPS.items():
+    if gk.startswith('_'): continue
+    g, nm = gk.split(':', 1)
+    n = app.get(key(g, nm))
+    if n is None and 'description' in fix:
+        t = pending.get(key(g, nm))
+        if t:
+            n = {'n': nm, 'g': g, 'd': fix['description'], 'c': t['c'], 'e': ennea(sum(t['t'])), 's': t['t'][3], 't': t['t']}
+            data['names'].append(n); app[key(g, nm)] = n; rep['new, description guessed'].append(f'{nm} ({g})')
+        continue
+    if n is None: continue
+    if 'description' in fix and not n['d'].strip(): n['d'] = fix['description']; rep['description guessed'].append(f'{nm} ({g})')
+    if 'traits' in fix and n['t'] != fix['traits']:
+        n['t'] = list(fix['traits']); n['e'] = ennea(sum(n['t'])); n['s'] = n['t'][3]; rep['scores fixed'].append(f'{nm} ({g})')
 rep['in app, not in workbook (kept)'] = [f"{n['n']} ({n['g']})" for k, n in app.items() if k not in seen]
 for k, v in rep.items(): print(f'{k}: {len(v)}')
 json.dump(rep, open('/tmp/merge_report.json', 'w'), ensure_ascii=False, indent=1)
