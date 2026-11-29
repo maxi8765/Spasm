@@ -8,7 +8,7 @@
 const json = (o, status = 200) => new Response(JSON.stringify(o), { status, headers: { 'content-type': 'application/json', 'cache-control': status === 200 ? 'public, max-age=86400' : 'no-store' } });
 const LANGS = { es: 'Spanish (neutral, understood in Spain and Latin America)', pt: 'Brazilian Portuguese', zh: 'Simplified Chinese', hi: 'Hindi' };
 const MODEL = '@cf/meta/llama-3.3-70b-instruct-fp8-fast';
-const DV = 3;
+const DV = 4;
 
 async function asset(request, env, path) {
   const url = new URL(path, request.url);
@@ -42,7 +42,7 @@ export async function translate(request, env) {
   const k = (u.searchParams.get('k') || '').slice(0, 80);
   if (!LANGS[lang] || !/^(d:[FM]:[^:]{1,40}|[cs]:[A-Z]+with[A-Z]+:\d{1,2})$/.test(k)) return json({ error: 'Bad request' }, 400);
   const kv = env.NAME_SUBMISSIONS;
-  const key = `tr:${lang}:${k}`;
+  const key = `tr:${lang}:${k}:${DV}`;
   if (kv) { const hit = await kv.get(key); if (hit) return json({ text: hit, cached: true }); }
   if (!env.AI) return json({ error: 'Translation is not set up yet' }, 503);
   let src;
