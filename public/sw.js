@@ -1,7 +1,7 @@
 // Offline support: cache the shell and data files as they are used.
-const CACHE = 'spasm-v67';
-const SHELL = ['/', '/index.html', '/css/app.css?r=67', '/js/app.js?r=67', '/js/engine.js?r=67', '/js/help.js?r=67', '/js/icons.js?r=67', '/js/share.js?r=67', '/js/i18n.js?r=67', '/js/tattoo.js?r=67',
-  '/img/logo.png', '/fonts/comfortaa-latin-400-normal.woff2', '/fonts/comfortaa-latin-700-normal.woff2', '/img/icon-192.png?v=2', '/paper.html', '/data/names.json?v=6', '/data/tables.json?v=6'];
+const CACHE = 'spasm-v68';
+const SHELL = ['/', '/index.html', '/css/app.css?r=67', '/js/app.js?r=68', '/js/engine.js?r=67', '/js/help.js?r=67', '/js/icons.js?r=67', '/js/share.js?r=67', '/js/i18n.js?r=67', '/js/tattoo.js?r=67',
+  '/img/logo.png', '/fonts/comfortaa-latin-400-normal.woff2', '/fonts/comfortaa-latin-700-normal.woff2', '/img/icon-192.png?v=2', '/paper.html', '/data/names.json?v=7', '/data/tables.json?v=7'];
 self.addEventListener('install', (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())));
 self.addEventListener('activate', (e) => e.waitUntil(
   caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())));
@@ -20,7 +20,7 @@ self.addEventListener('fetch', (e) => {
 // ---------- name of the day notifications ----------
 // Same choice as nameOfDay() in js/engine.js, so the notification matches the home screen.
 async function nameOfDay() {
-  const res = await fetch('/data/names.json?v=6');
+  const res = await fetch('/data/names.json?v=7');
   const rows = await res.json();
   const pool = rows.filter((r) => r[2] === 'a');
   const d = new Date();
@@ -36,7 +36,7 @@ async function showDaily() {
     url = `/#/meaning/${g}/${encodeURIComponent(n)}`;
     title = `Name of the day: ${n}`;
     try {
-      const shard = await (await fetch(`/data/desc/${g}-${L >= 'A' && L <= 'Z' ? L : '_'}.json?v=6`)).json();
+      const shard = await (await fetch(`/data/desc/${g}-${L >= 'A' && L <= 'Z' ? L : '_'}.json?v=7`)).json();
       const d = shard[n] || '';
       if (d) body = d.length > 140 ? d.slice(0, 137).replace(/\s+\S*$/, '') + '...' : d;
     } catch { /* keep default body */ }

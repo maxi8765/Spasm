@@ -14,7 +14,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'data', 'spasm.json')
 BANDS = [(41, 60, 7), (38, 40, 8), (36, 37, 3), (34, 35, 2), (32, 33, 6), (30, 31, 9), (28, 29, 4), (25, 27, 1), (1, 24, 5)]
 GENDER_FIX = {'Temperance': 'F', 'Jean': 'M', 'Nusque': 'M', 'Thelia': 'F'}  # gender cell blank or mistyped in the workbook
-KEEP_CAT = {('M', 'preston')}  # Ian set Preston to unusual
+KEEP_CAT = set()  # Ian's earlier calls (Preston, Sanjeev) now go with Forebears and the workbook
 
 def ennea(score):
     return next(t for lo, hi, t in BANDS if lo <= score <= hi)
@@ -87,6 +87,11 @@ for gk, fix in GAPS.items():
     if 'category' in fix and n['c'] != fix['category']: n['c'] = fix['category']; rep['common/unusual set by Ian'].append(f'{nm} ({g})')
     if 'traits' in fix and n['t'] != fix['traits']:
         n['t'] = list(fix['traits']); n['e'] = ennea(sum(n['t'])); n['s'] = n['t'][3]; rep['scores fixed'].append(f'{nm} ({g})')
+# common/unusual from Forebears, per name across both genders
+FB = json.load(open(os.path.join(ROOT, 'data', 'forebears.json'), encoding='utf-8'))['names']
+for n in data['names']:
+    t = FB.get(n['n'])
+    if t and n['c'] != t: n['c'] = t; rep['common/unusual from Forebears'].append(f"{n['n']} ({n['g']}) -> {t}")
 rep['in app, not in workbook (kept)'] = [f"{n['n']} ({n['g']})" for k, n in app.items() if k not in seen]
 for k, v in rep.items(): print(f'{k}: {len(v)}')
 json.dump(rep, open('/tmp/merge_report.json', 'w'), ensure_ascii=False, indent=1)
