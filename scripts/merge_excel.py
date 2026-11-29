@@ -79,11 +79,12 @@ for gk, fix in GAPS.items():
     if n is None and 'description' in fix:
         t = pending.get(key(g, nm))
         if t:
-            n = {'n': nm, 'g': g, 'd': fix['description'], 'c': t['c'], 'e': ennea(sum(t['t'])), 's': t['t'][3], 't': t['t']}
+            n = {'n': nm, 'g': g, 'd': fix['description'], 'c': fix.get('category', t['c']), 'e': ennea(sum(t['t'])), 's': t['t'][3], 't': t['t']}
             data['names'].append(n); app[key(g, nm)] = n; rep['new, description guessed'].append(f'{nm} ({g})')
         continue
     if n is None: continue
     if 'description' in fix and not n['d'].strip(): n['d'] = fix['description']; rep['description guessed'].append(f'{nm} ({g})')
+    if 'category' in fix and n['c'] != fix['category']: n['c'] = fix['category']; rep['common/unusual set by Ian'].append(f'{nm} ({g})')
     if 'traits' in fix and n['t'] != fix['traits']:
         n['t'] = list(fix['traits']); n['e'] = ennea(sum(n['t'])); n['s'] = n['t'][3]; rep['scores fixed'].append(f'{nm} ({g})')
 rep['in app, not in workbook (kept)'] = [f"{n['n']} ({n['g']})" for k, n in app.items() if k not in seen]

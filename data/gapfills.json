@@ -1,7 +1,29 @@
 {
   "_about": "Gaps in David's later workbook (Clint_excel aug18, saved Oct 2024), filled in Nov 2026. Descriptions are guesses written in David's style from his scores, for him to check. Applied by scripts/merge_excel.py. Scores are in workbook order: charisma (1-10), then nine traits (1-5).",
-  "F:Hanne": {"description": "Hanne doesn't do fuss. She doesn't do fireworks, karaoke or surprise parties either, so don't bother. What she does do is notice things: the friend who went quiet at dinner, the colleague who's about to crack, the bloke who's lying about where he was on Thursday. She'll say nothing, put the kettle on and sort it out quietly. Not the life of the party, but very often the reason there's still a party to go to."},
-  "F:Rellish": {"description": "Yes, Rellish, and she does. She relishes the lot: the late nights, the road trips nobody planned, the third bottle of red and the stranger at the bar who turns out to be a sculptor from Lisbon. She gives away her last twenty dollars, her best jacket and most of her secrets without a second thought, and somehow it all comes back to her. Keep up if you can. Most can't."},
-  "M:Sanjeev": {"description": "Sanjeev could talk his way into any party and usually does, generally with a new idea, a terrible pun and somebody else's hat. He's generous to a fault, funny without trying and happy to have a crack at anything once. Just don't put him in charge of anything with a deadline, and don't expect him to notice that you've been upset for a week. He'll get there. Eventually. Probably with flowers."},
-  "F:Lorin": {"traits": [8, 2, 3, 4, 5, 4, 3, 2, 5, 2], "note": "Motivation was 6, above the 1-5 scale; set to 5"}
+  "F:Hanne": {
+    "description": "Hanne doesn't do fuss. She doesn't do fireworks, karaoke or surprise parties either, so don't bother. What she does do is notice things: the friend who went quiet at dinner, the colleague who's about to crack, the bloke who's lying about where he was on Thursday. She'll say nothing, put the kettle on and sort it out quietly. Not the life of the party, but very often the reason there's still a party to go to."
+  },
+  "F:Rellish": {
+    "description": "Yes, Rellish, and she does. She relishes the lot: the late nights, the road trips nobody planned, the third bottle of red and the stranger at the bar who turns out to be a sculptor from Lisbon. She gives away her last twenty dollars, her best jacket and most of her secrets without a second thought, and somehow it all comes back to her. Keep up if you can. Most can't."
+  },
+  "M:Sanjeev": {
+    "description": "Sanjeev could talk his way into any party and usually does, generally with a new idea, a terrible pun and somebody else's hat. He's generous to a fault, funny without trying and happy to have a crack at anything once. Just don't put him in charge of anything with a deadline, and don't expect him to notice that you've been upset for a week. He'll get there. Eventually. Probably with flowers.",
+    "category": "a",
+    "note": "Workbook says unusual; set to common per Ian"
+  },
+  "F:Lorin": {
+    "traits": [
+      8,
+      2,
+      3,
+      4,
+      5,
+      4,
+      3,
+      2,
+      5,
+      2
+    ],
+    "note": "Motivation was 6, above the 1-5 scale; set to 5"
+  }
 }
