@@ -1355,7 +1355,7 @@ boot().catch(() => { view.innerHTML = '<p class="loading">Could not load SPASM. 
 // ---------- updates ----------
 // Installed copies check for a new release whenever they're opened or brought back to the front.
 // Run scripts/bump_version.py on each release; it updates APP_VERSION, version.json and the cache name together.
-const APP_VERSION = 65;
+const APP_VERSION = 66;
 let updateShown = false;
 function showUpdate() {
   if (updateShown) return;
@@ -1364,16 +1364,36 @@ function showUpdate() {
   const bar = document.createElement('button');
   bar.id = 'updatebar';
   bar.textContent = 'SPASM has been updated. Tap to refresh.';
-  bar.onclick = () => location.reload();
+  bar.onclick = hardRefresh;
   document.body.append(bar);
   // if they leave the app, refresh quietly so it's current when they come back
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') location.reload(); }, { once: true });
 }
+// Drop the old offline copy completely, then load the newest files from the server.
+async function hardRefresh() {
+  const bar = document.getElementById('updatebar');
+  if (bar) bar.textContent = 'Updating...';
+  try { sessionStorage.setItem('spasm.updTried', String(APP_VERSION)); } catch { /* ignore */ }
+  try {
+    const regs = await navigator.serviceWorker.getRegistrations();
+    await Promise.all(regs.map((r) => r.unregister()));
+    await Promise.all((await caches.keys()).map((k) => caches.delete(k)));
+  } catch { /* reload anyway */ }
+  const u = new URL(location.href);
+  u.searchParams.set('u', String(Date.now()));
+  location.replace(u.toString());
+}
+if (new URLSearchParams(location.search).has('u')) history.replaceState(null, '', location.pathname + location.hash);
 async function checkForUpdate(reg) {
   try {
     const r = await fetch('/version.json', { cache: 'no-store' });
     const { v } = await r.json();
-    if (v > APP_VERSION) { if (reg) reg.update().catch(() => {}); showUpdate(); }
+    if (v > APP_VERSION) {
+      // already tried a hard refresh for this version in this session and it didn't take: don't nag
+      let tried = null; try { tried = sessionStorage.getItem('spasm.updTried'); } catch { /* ignore */ }
+      if (tried === String(APP_VERSION)) return;
+      if (reg) reg.update().catch(() => {}); showUpdate();
+    }
   } catch { /* offline */ }
 }
 if ('serviceWorker' in navigator) {
