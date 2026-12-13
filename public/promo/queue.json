@@ -1,0 +1,311 @@
+{
+ "about": "SPASM promo videos for Buffer. A scheduled task posts these in order; it checks Buffer for posts already made with each name.",
+ "items": [
+  {
+   "name": "Henry",
+   "gender": "M",
+   "video": "https://app.spasm.pro/promo/spasm-henry.mp4",
+   "youtube_on_buffer_already": true,
+   "x_text": "\"Good old Henry.\" Know one? Tag him. Free at spasm.pro #NameMeaning",
+   "youtube_text": "\"Good old Henry.\" Know one? Tag him. Free at spasm.pro\n#Henry #NameMeaning #WhatsInAName #SPASM #Shorts",
+   "youtube_title": "What does the name Henry say about you? #Shorts"
+  },
+  {
+   "name": "Mia",
+   "gender": "F",
+   "video": "https://app.spasm.pro/promo/spasm-mia.mp4",
+   "youtube_on_buffer_already": true,
+   "x_text": "Fairy floss or Olympic show jumper? Which Mia do you know? Free at spasm.pro #NameMeaning",
+   "youtube_text": "Fairy floss or Olympic show jumper? Which Mia do you know? Free at spasm.pro\n#Mia #NameMeaning #WhatsInAName #SPASM #Shorts",
+   "youtube_title": "What does the name Mia say about you? #Shorts"
+  },
+  {
+   "name": "Thomas",
+   "gender": "M",
+   "video": "https://app.spasm.pro/promo/spasm-thomas.mp4",
+   "youtube_on_buffer_already": true,
+   "x_text": "Thomas, you've been described as a set of architect's drawings. Tag a Thomas. Free at spasm.pro #NameMeaning",
+   "youtube_text": "Thomas, you've been described as a set of architect's drawings. Tag a Thomas. Free at spasm.pro\n#Thomas #NameMeaning #WhatsInAName #SPASM #Shorts",
+   "youtube_title": "What does the name Thomas say about you? #Shorts"
+  },
+  {
+   "name": "Grace",
+   "gender": "F",
+   "video": "https://app.spasm.pro/promo/spasm-grace.mp4",
+   "youtube_on_buffer_already": true,
+   "x_text": "Born 40 years old. Tag the Grace in your life. Free at spasm.pro #NameMeaning",
+   "youtube_text": "Born 40 years old. Tag the Grace in your life. Free at spasm.pro\n#Grace #NameMeaning #WhatsInAName #SPASM #Shorts",
+   "youtube_title": "What does the name Grace say about you? #Shorts"
+  },
+  {
+   "name": "Sophie",
+   "gender": "F",
+   "video": "https://app.spasm.pro/promo/spasm-sophie.mp4",
+   "youtube_on_buffer_already": true,
+   "x_text": "Every Sophie is someone's favourite block of chocolate. Tag one. Free at spasm.pro #NameMeaning",
+   "youtube_text": "Every Sophie is someone's favourite block of chocolate. Tag one. Free at spasm.pro\n#Sophie #NameMeaning #WhatsInAName #SPASM #Shorts",
+   "youtube_title": "What does the name Sophie say about you? #Shorts"
+  },
+  {
+   "name": "Amelia",
+   "gender": "F",
+   "video": "https://app.spasm.pro/promo/spasm-amelia.mp4",
+   "youtube_on_buffer_already": true,
+   "x_text": "Amelia rhymes with \"Aaah, Christ it's hot\". Tag an Amelia. Free at spasm.pro #NameMeaning",
+   "youtube_text": "Amelia rhymes with \"Aaah, Christ it's hot\". Tag an Amelia. Free at spasm.pro\n#Amelia #NameMeaning #WhatsInAName #SPASM #Shorts",
+   "youtube_title": "What does the name Amelia say about you? #Shorts"
+  },
+  {
+   "name": "Lachlan",
+   "gender": "M",
+   "video": "https://app.spasm.pro/promo/spasm-lachlan.mp4",
+   "youtube_on_buffer_already": true,
+   "x_text": "Lachlan never does wrong by others. Allegedly. Tag a Lachlan. Free at spasm.pro #NameMeaning",
+   "youtube_text": "Lachlan never does wrong by others. Allegedly. Tag a Lachlan. Free at spasm.pro\n#Lachlan #NameMeaning #WhatsInAName #SPASM #Shorts",
+   "youtube_title": "What does the name Lachlan say about you? #Shorts"
+  },
+  {
+   "name": "Jack",
+   "gender": "M",
+   "video": "https://app.spasm.pro/promo/spasm-jack.mp4",
+   "youtube_on_buffer_already": false,
+   "x_text": "What does the name Jack say about you? Tag a Jack. Free at spasm.pro #NameMeaning",
+   "youtube_text": "What does the name Jack say about you? Tag a Jack. Free at spasm.pro\n#Jack #NameMeaning #WhatsInAName #SPASM #Shorts",
+   "youtube_title": "What does the name Jack say about you? #Shorts"
+  },
+  {
+   "name": "Oliver",
+   "gender": "M",
+   "video": "https://app.spasm.pro/promo/spasm-oliver.mp4",
+   "youtube_on_buffer_already": false,
+   "x_text": "What does the name Oliver say about you? Tag an Oliver. Free at spasm.pro #NameMeaning",
+   "youtube_text": "What does the name Oliver say about you? Tag an Oliver. Free at spasm.pro\n#Oliver #NameMeaning #WhatsInAName #SPASM #Shorts",
+   "youtube_title": "What does the name Oliver say about you? #Shorts"
+  },
+  {
+   "name": "Charlotte",
+   "gender": "F",
+   "video": "https://app.spasm.pro/promo/spasm-charlotte.mp4",
+   "youtube_on_buffer_already": false,
+   "x_text": "What does the name Charlotte say about you? Tag a Charlotte. Free at spasm.pro #NameMeaning",
+   "youtube_text": "What does the name Charlotte say about you? Tag a Charlotte. Free at spasm.pro\n#Charlotte #NameMeaning #WhatsInAName #SPASM #Shorts",
+   "youtube_title": "What does the name Charlotte say about you? #Shorts"
+  },
+  {
+   "name": "Noah",
+   "gender": "M",
+   "video": "https://app.spasm.pro/promo/spasm-noah.mp4",
+   "youtube_on_buffer_already": false,
+   "x_text": "What does the name Noah say about you? Tag a Noah. Free at spasm.pro #NameMeaning",
+   "youtube_text": "What does the name Noah say about you? Tag a Noah. Free at spasm.pro\n#Noah #NameMeaning #WhatsInAName #SPASM #Shorts",
+   "youtube_title": "What does the name Noah say about you? #Shorts"
+  },
+  {
+   "name": "William",
+   "gender": "M",
+   "video": "https://app.spasm.pro/promo/spasm-william.mp4",
+   "youtube_on_buffer_already": false,
+   "x_text": "What does the name William say about you? Tag a William. Free at spasm.pro #NameMeaning",
+   "youtube_text": "What does the name William say about you? Tag a William. Free at spasm.pro\n#William #NameMeaning #WhatsInAName #SPASM #Shorts",
+   "youtube_title": "What does the name William say about you? #Shorts"
+  },
+  {
+   "name": "Isla",
+   "gender": "F",
+   "video": "https://app.spasm.pro/promo/spasm-isla.mp4",
+   "youtube_on_buffer_already": false,
+   "x_text": "What does the name Isla say about you? Tag an Isla. Free at spasm.pro #NameMeaning",
+   "youtube_text": "What does the name Isla say about you? Tag an Isla. Free at spasm.pro\n#Isla #NameMeaning #WhatsInAName #SPASM #Shorts",
+   "youtube_title": "What does the name Isla say about you? #Shorts"
+  },
+  {
+   "name": "Ava",
+   "gender": "F",
+   "video": "https://app.spasm.pro/promo/spasm-ava.mp4",
+   "youtube_on_buffer_already": false,
+   "x_text": "What does the name Ava say about you? Tag an Ava. Free at spasm.pro #NameMeaning",
+   "youtube_text": "What does the name Ava say about you? Tag an Ava. Free at spasm.pro\n#Ava #NameMeaning #WhatsInAName #SPASM #Shorts",
+   "youtube_title": "What does the name Ava say about you? #Shorts"
+  },
+  {
+   "name": "Chloe",
+   "gender": "F",
+   "video": "https://app.spasm.pro/promo/spasm-chloe.mp4",
+   "youtube_on_buffer_already": false,
+   "x_text": "What does the name Chloe say about you? Tag a Chloe. Free at spasm.pro #NameMeaning",
+   "youtube_text": "What does the name Chloe say about you? Tag a Chloe. Free at spasm.pro\n#Chloe #NameMeaning #WhatsInAName #SPASM #Shorts",
+   "youtube_title": "What does the name Chloe say about you? #Shorts"
+  },
+  {
+   "name": "Ella",
+   "gender": "F",
+   "video": "https://app.spasm.pro/promo/spasm-ella.mp4",
+   "youtube_on_buffer_already": false,
+   "x_text": "What does the name Ella say about you? Tag an Ella. Free at spasm.pro #NameMeaning",
+   "youtube_text": "What does the name Ella say about you? Tag an Ella. Free at spasm.pro\n#Ella #NameMeaning #WhatsInAName #SPASM #Shorts",
+   "youtube_title": "What does the name Ella say about you? #Shorts"
+  },
+  {
+   "name": "James",
+   "gender": "M",
+   "video": "https://app.spasm.pro/promo/spasm-james.mp4",
+   "youtube_on_buffer_already": false,
+   "x_text": "What does the name James say about you? Tag a James. Free at spasm.pro #NameMeaning",
+   "youtube_text": "What does the name James say about you? Tag a James. Free at spasm.pro\n#James #NameMeaning #WhatsInAName #SPASM #Shorts",
+   "youtube_title": "What does the name James say about you? #Shorts"
+  },
+  {
+   "name": "Zoe",
+   "gender": "F",
+   "video": "https://app.spasm.pro/promo/spasm-zoe.mp4",
+   "youtube_on_buffer_already": false,
+   "x_text": "What does the name Zoe say about you? Tag a Zoe. Free at spasm.pro #NameMeaning",
+   "youtube_text": "What does the name Zoe say about you? Tag a Zoe. Free at spasm.pro\n#Zoe #NameMeaning #WhatsInAName #SPASM #Shorts",
+   "youtube_title": "What does the name Zoe say about you? #Shorts"
+  },
+  {
+   "name": "Ethan",
+   "gender": "M",
+   "video": "https://app.spasm.pro/promo/spasm-ethan.mp4",
+   "youtube_on_buffer_already": false,
+   "x_text": "What does the name Ethan say about you? Tag an Ethan. Free at spasm.pro #NameMeaning",
+   "youtube_text": "What does the name Ethan say about you? Tag an Ethan. Free at spasm.pro\n#Ethan #NameMeaning #WhatsInAName #SPASM #Shorts",
+   "youtube_title": "What does the name Ethan say about you? #Shorts"
+  },
+  {
+   "name": "Harper",
+   "gender": "F",
+   "video": "https://app.spasm.pro/promo/spasm-harper.mp4",
+   "youtube_on_buffer_already": false,
+   "x_text": "What does the name Harper say about you? Tag a Harper. Free at spasm.pro #NameMeaning",
+   "youtube_text": "What does the name Harper say about you? Tag a Harper. Free at spasm.pro\n#Harper #NameMeaning #WhatsInAName #SPASM #Shorts",
+   "youtube_title": "What does the name Harper say about you? #Shorts"
+  },
+  {
+   "name": "Max",
+   "gender": "M",
+   "video": "https://app.spasm.pro/promo/spasm-max.mp4",
+   "youtube_on_buffer_already": false,
+   "x_text": "What does the name Max say about you? Tag a Max. Free at spasm.pro #NameMeaning",
+   "youtube_text": "What does the name Max say about you? Tag a Max. Free at spasm.pro\n#Max #NameMeaning #WhatsInAName #SPASM #Shorts",
+   "youtube_title": "What does the name Max say about you? #Shorts"
+  },
+  {
+   "name": "Hudson",
+   "gender": "M",
+   "video": "https://app.spasm.pro/promo/spasm-hudson.mp4",
+   "youtube_on_buffer_already": false,
+   "x_text": "What does the name Hudson say about you? Tag a Hudson. Free at spasm.pro #NameMeaning",
+   "youtube_text": "What does the name Hudson say about you? Tag a Hudson. Free at spasm.pro\n#Hudson #NameMeaning #WhatsInAName #SPASM #Shorts",
+   "youtube_title": "What does the name Hudson say about you? #Shorts"
+  },
+  {
+   "name": "Matilda",
+   "gender": "F",
+   "video": "https://app.spasm.pro/promo/spasm-matilda.mp4",
+   "youtube_on_buffer_already": false,
+   "x_text": "What does the name Matilda say about you? Tag a Matilda. Free at spasm.pro #NameMeaning",
+   "youtube_text": "What does the name Matilda say about you? Tag a Matilda. Free at spasm.pro\n#Matilda #NameMeaning #WhatsInAName #SPASM #Shorts",
+   "youtube_title": "What does the name Matilda say about you? #Shorts"
+  },
+  {
+   "name": "Sarah",
+   "gender": "F",
+   "video": "https://app.spasm.pro/promo/spasm-sarah.mp4",
+   "youtube_on_buffer_already": false,
+   "x_text": "What does the name Sarah say about you? Tag a Sarah. Free at spasm.pro #NameMeaning",
+   "youtube_text": "What does the name Sarah say about you? Tag a Sarah. Free at spasm.pro\n#Sarah #NameMeaning #WhatsInAName #SPASM #Shorts",
+   "youtube_title": "What does the name Sarah say about you? #Shorts"
+  },
+  {
+   "name": "Michael",
+   "gender": "M",
+   "video": "https://app.spasm.pro/promo/spasm-michael.mp4",
+   "youtube_on_buffer_already": false,
+   "x_text": "What does the name Michael say about you? Tag a Michael. Free at spasm.pro #NameMeaning",
+   "youtube_text": "What does the name Michael say about you? Tag a Michael. Free at spasm.pro\n#Michael #NameMeaning #WhatsInAName #SPASM #Shorts",
+   "youtube_title": "What does the name Michael say about you? #Shorts"
+  },
+  {
+   "name": "David",
+   "gender": "M",
+   "video": "https://app.spasm.pro/promo/spasm-david.mp4",
+   "youtube_on_buffer_already": false,
+   "x_text": "What does the name David say about you? Tag a David. Free at spasm.pro #NameMeaning",
+   "youtube_text": "What does the name David say about you? Tag a David. Free at spasm.pro\n#David #NameMeaning #WhatsInAName #SPASM #Shorts",
+   "youtube_title": "What does the name David say about you? #Shorts"
+  },
+  {
+   "name": "Emma",
+   "gender": "F",
+   "video": "https://app.spasm.pro/promo/spasm-emma.mp4",
+   "youtube_on_buffer_already": false,
+   "x_text": "What does the name Emma say about you? Tag an Emma. Free at spasm.pro #NameMeaning",
+   "youtube_text": "What does the name Emma say about you? Tag an Emma. Free at spasm.pro\n#Emma #NameMeaning #WhatsInAName #SPASM #Shorts",
+   "youtube_title": "What does the name Emma say about you? #Shorts"
+  },
+  {
+   "name": "Daniel",
+   "gender": "M",
+   "video": "https://app.spasm.pro/promo/spasm-daniel.mp4",
+   "youtube_on_buffer_already": false,
+   "x_text": "What does the name Daniel say about you? Tag a Daniel. Free at spasm.pro #NameMeaning",
+   "youtube_text": "What does the name Daniel say about you? Tag a Daniel. Free at spasm.pro\n#Daniel #NameMeaning #WhatsInAName #SPASM #Shorts",
+   "youtube_title": "What does the name Daniel say about you? #Shorts"
+  },
+  {
+   "name": "Josh",
+   "gender": "M",
+   "video": "https://app.spasm.pro/promo/spasm-josh.mp4",
+   "youtube_on_buffer_already": false,
+   "x_text": "What does the name Josh say about you? Tag a Josh. Free at spasm.pro #NameMeaning",
+   "youtube_text": "What does the name Josh say about you? Tag a Josh. Free at spasm.pro\n#Josh #NameMeaning #WhatsInAName #SPASM #Shorts",
+   "youtube_title": "What does the name Josh say about you? #Shorts"
+  },
+  {
+   "name": "Kate",
+   "gender": "F",
+   "video": "https://app.spasm.pro/promo/spasm-kate.mp4",
+   "youtube_on_buffer_already": false,
+   "x_text": "What does the name Kate say about you? Tag a Kate. Free at spasm.pro #NameMeaning",
+   "youtube_text": "What does the name Kate say about you? Tag a Kate. Free at spasm.pro\n#Kate #NameMeaning #WhatsInAName #SPASM #Shorts",
+   "youtube_title": "What does the name Kate say about you? #Shorts"
+  },
+  {
+   "name": "Ben",
+   "gender": "M",
+   "video": "https://app.spasm.pro/promo/spasm-ben.mp4",
+   "youtube_on_buffer_already": false,
+   "x_text": "What does the name Ben say about you? Tag a Ben. Free at spasm.pro #NameMeaning",
+   "youtube_text": "What does the name Ben say about you? Tag a Ben. Free at spasm.pro\n#Ben #NameMeaning #WhatsInAName #SPASM #Shorts",
+   "youtube_title": "What does the name Ben say about you? #Shorts"
+  },
+  {
+   "name": "Tom",
+   "gender": "M",
+   "video": "https://app.spasm.pro/promo/spasm-tom.mp4",
+   "youtube_on_buffer_already": false,
+   "x_text": "What does the name Tom say about you? Tag a Tom. Free at spasm.pro #NameMeaning",
+   "youtube_text": "What does the name Tom say about you? Tag a Tom. Free at spasm.pro\n#Tom #NameMeaning #WhatsInAName #SPASM #Shorts",
+   "youtube_title": "What does the name Tom say about you? #Shorts"
+  },
+  {
+   "name": "Sam",
+   "gender": "M",
+   "video": "https://app.spasm.pro/promo/spasm-sam.mp4",
+   "youtube_on_buffer_already": false,
+   "x_text": "What does the name Sam say about you? Tag a Sam. Free at spasm.pro #NameMeaning",
+   "youtube_text": "What does the name Sam say about you? Tag a Sam. Free at spasm.pro\n#Sam #NameMeaning #WhatsInAName #SPASM #Shorts",
+   "youtube_title": "What does the name Sam say about you? #Shorts"
+  },
+  {
+   "name": "Evie",
+   "gender": "F",
+   "video": "https://app.spasm.pro/promo/spasm-evie.mp4",
+   "youtube_on_buffer_already": false,
+   "x_text": "What does the name Evie say about you? Tag an Evie. Free at spasm.pro #NameMeaning",
+   "youtube_text": "What does the name Evie say about you? Tag an Evie. Free at spasm.pro\n#Evie #NameMeaning #WhatsInAName #SPASM #Shorts",
+   "youtube_title": "What does the name Evie say about you? #Shorts"
+  }
+ ]
+}
