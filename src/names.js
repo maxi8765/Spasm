@@ -30,10 +30,27 @@ async function allAdded(env) {
   return out.sort((a, b) => a.n.localeCompare(b.n));
 }
 
+// Names written by the scheduled task, kept in D1 (table autonames) and shown only once
+// release_at has passed. A name David adds or edits on the admin page (KV) takes precedence.
+async function released(env, all = false) {
+  if (!env.STATS) return [];
+  try {
+    const q = all ? 'SELECT * FROM autonames' : 'SELECT * FROM autonames WHERE release_at <= ?';
+    const st = env.STATS.prepare(q);
+    const { results } = await (all ? st : st.bind(new Date().toISOString())).all();
+    return results.map((r) => {
+      const t = JSON.parse(r.t), score = t.reduce((a, b) => a + b, 0);
+      return { n: r.n, g: r.g, c: r.c === 'z' ? 'z' : 'a', d: r.d, t, score, e: enneaFromScore(score), s: t[3], at: r.release_at, auto: true };
+    });
+  } catch { return []; }
+}
+
 // Public: what the app merges in. Rows match public/data/names.json.
 export async function extraNames(env) {
   if (!env.NAME_SUBMISSIONS) return json({ names: [] }, 200, { 'cache-control': 'public, max-age=60' });
-  const list = await allAdded(env);
+  const kv = await allAdded(env);
+  const have = new Set(kv.map((r) => r.g + ':' + r.n.toLowerCase()));
+  const list = kv.concat((await released(env)).filter((r) => !have.has(r.g + ':' + r.n.toLowerCase())));
   const names = list.map((r) => ({
     row: [r.n, r.g, r.c, r.e, r.s, r.t.map((v, i) => (i === 0 && v >= 10 ? 'A' : String(v))).join('')],
     d: r.d,
@@ -45,7 +62,12 @@ export async function extraNames(env) {
 export async function adminNames(request, env) {
   const bad = checkKey(request, env);
   if (bad) return bad;
-  if (request.method === 'GET') return json({ names: await allAdded(env) });
+  if (request.method === 'GET') {
+    const kv = await allAdded(env);
+    const have = new Set(kv.map((r) => r.g + ':' + r.n.toLowerCase()));
+    const auto = (await released(env, true)).filter((r) => !have.has(r.g + ':' + r.n.toLowerCase()));
+    return json({ names: kv.concat(auto).sort((a, b) => a.n.localeCompare(b.n)) });
+  }
 
   let body;
   try { body = await request.json(); } catch { return json({ error: 'Bad request' }, 400); }
@@ -56,6 +78,7 @@ export async function adminNames(request, env) {
 
   if (request.method === 'DELETE') {
     await env.NAME_SUBMISSIONS.delete(key);
+    if (env.STATS) { try { await env.STATS.prepare('DELETE FROM autonames WHERE g = ? AND lower(n) = ?').bind(g, name.toLowerCase()).run(); } catch { /* none */ } }
     return json({ ok: true });
   }
   if (request.method !== 'POST') return json({ error: 'Method not allowed' }, 405);

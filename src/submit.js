@@ -25,6 +25,13 @@ export async function submitName(request, env) {
     photoUrl = new URL(`/api/photo/${token}`, request.url).toString();
   }
   await env.NAME_SUBMISSIONS.put(`${record.at}:${gender}:${name.toLowerCase()}`, JSON.stringify(record));
+  // queue it for the scheduled write-up task (it reads the D1 database, not KV)
+  if (env.STATS) {
+    try {
+      await env.STATS.prepare("INSERT OR IGNORE INTO requests (ref, at, name, gender, note, email, paid, status) VALUES (?, ?, ?, ?, ?, ?, ?, 'new')")
+        .bind(record.ref, record.at, name, gender, record.note, record.email, record.paid).run();
+    } catch { /* the KV copy is enough for the admin page */ }
+  }
   return json({ ok: true, ref: record.ref, photoUrl });
 }
 
@@ -96,6 +103,8 @@ export async function adminDelete(request, env) {
     try { r = JSON.parse(v); } catch { /* delete anyway */ }
     if (r.paid) return json({ error: 'Paid requests can\'t be deleted' }, 409);
     if (r.photo) await env.NAME_SUBMISSIONS.delete(`photo:${r.photo}`);
+    // a deleted request shouldn't be written up later
+    if (r.ref && env.STATS) { try { await env.STATS.prepare("UPDATE requests SET status = 'deleted' WHERE ref = ? AND status = 'new'").bind(r.ref).run(); } catch { /* none */ } }
   }
   await env.NAME_SUBMISSIONS.delete(k);
   return json({ ok: true });
