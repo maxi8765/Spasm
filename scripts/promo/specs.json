@@ -1,0 +1,2233 @@
+[
+ {
+  "id": "spasm-henry",
+  "kind": "name",
+  "name": "Henry",
+  "gender": "M",
+  "type": {
+   "en": "The Challenger",
+   "zh": "挑战者",
+   "hi": "चुनौती देने वाला"
+  },
+  "adv": {
+   "en": "The Steady",
+   "zh": "稳定型",
+   "hi": "स्थिर"
+  },
+  "advLine": {
+   "en": "Affectionate, reliable, and in no particular hurry.",
+   "zh": "深情、可靠，而且一点也不着急。",
+   "hi": "प्यार भरा, भरोसेमंद, और कोई जल्दी नहीं।"
+  },
+  "typeLine": {
+   "en": "Self-confident, decisive and protective, does not back down.",
+   "zh": "自信、果断、有保护欲，从不退让。",
+   "hi": "आत्मविश्वासी, निर्णायक और रक्षक, पीछे नहीं हटता।"
+  },
+  "desc": "“Good old Henry,” you say. He’s not bright enough to be evil but he’s certainly good enough to be wonderful. And by God, he is."
+ },
+ {
+  "id": "spasm-mia",
+  "kind": "name",
+  "name": "Mia",
+  "gender": "F",
+  "type": {
+   "en": "The Individualist",
+   "zh": "个人主义者",
+   "hi": "व्यक्तिवादी"
+  },
+  "adv": {
+   "en": "The Explorer",
+   "zh": "探险家",
+   "hi": "खोजकर्ता"
+  },
+  "advLine": {
+   "en": "Has a Play Cupboard, and is not afraid to use it.",
+   "zh": "有一个\"玩具柜\"，而且敢用。",
+   "hi": "एक \"प्ले कपबोर्ड\" है, और इस्तेमाल करने से डरता नहीं।"
+  },
+  "typeLine": {
+   "en": "Sensitive, expressive and self-aware, sometimes moody.",
+   "zh": "敏感、善于表达、有自知之明，偶尔情绪化。",
+   "hi": "संवेदनशील, अभिव्यक्त करने वाला और आत्म-जागरूक, कभी-कभी मूडी।"
+  },
+  "desc": "Option A:  Mia is a mound of fairy floss that you buy on a stick at the show. She is therefore very sweet and too much of her might make you ill.\n\nOption B:  An Olympic Show Jumper that is full of guts, skill and grace. I kid you not."
+ },
+ {
+  "id": "spasm-thomas",
+  "kind": "name",
+  "name": "Thomas",
+  "gender": "M",
+  "type": {
+   "en": "The Reformer",
+   "zh": "完美主义者",
+   "hi": "सुधारक"
+  },
+  "adv": {
+   "en": "The Curious",
+   "zh": "好奇型",
+   "hi": "जिज्ञासु"
+  },
+  "advLine": {
+   "en": "Open to suggestions, within reason.",
+   "zh": "愿意尝试新建议，但有分寸。",
+   "hi": "सुझावों के लिए खुला, एक हद तक।"
+  },
+  "typeLine": {
+   "en": "Principled, purposeful and self-controlled, with a strong sense of right and wrong.",
+   "zh": "有原则、有目标、自律，是非观念很强。",
+   "hi": "सिद्धांतवादी, उद्देश्यपूर्ण और संयमी, सही-गलत की गहरी समझ।"
+  },
+  "desc": "Earnest and organised if he has no nickname, Thomas has a personality similar to that of a set of architect’s drawings for any modern office block."
+ },
+ {
+  "id": "spasm-grace",
+  "kind": "name",
+  "name": "Grace",
+  "gender": "F",
+  "type": {
+   "en": "The Loyalist",
+   "zh": "忠诚者",
+   "hi": "वफ़ादार"
+  },
+  "adv": {
+   "en": "The Homebody",
+   "zh": "宅家型",
+   "hi": "घरेलू"
+  },
+  "advLine": {
+   "en": "Prefers a cup of tea and an early night.",
+   "zh": "更喜欢一杯茶和早点睡觉。",
+   "hi": "एक कप चाय और जल्दी सोना पसंद।"
+  },
+  "typeLine": {
+   "en": "Committed, responsible and security-minded, quick to spot trouble.",
+   "zh": "忠诚、负责、重视安全感，善于发现麻烦。",
+   "hi": "प्रतिबद्ध, ज़िम्मेदार और सुरक्षा का ध्यान रखने वाला, मुसीबत जल्दी भाँप लेता है।"
+  },
+  "desc": "Born as a 40 year old and therefore measured and wise before her time, Grace has great faith in her friends because she often sees their future before they do. How do you top that?"
+ },
+ {
+  "id": "spasm-sophie",
+  "kind": "name",
+  "name": "Sophie",
+  "gender": "F",
+  "type": {
+   "en": "The Helper",
+   "zh": "助人者",
+   "hi": "सहायक"
+  },
+  "adv": {
+   "en": "The Curious",
+   "zh": "好奇型",
+   "hi": "जिज्ञासु"
+  },
+  "advLine": {
+   "en": "Open to suggestions, within reason.",
+   "zh": "愿意尝试新建议，但有分寸。",
+   "hi": "सुझावों के लिए खुला, एक हद तक।"
+  },
+  "typeLine": {
+   "en": "Warm, generous and people-pleasing, happiest when needed.",
+   "zh": "热情、慷慨、乐于讨好别人，被需要时最开心。",
+   "hi": "गर्मजोशी भरा, उदार और सबको खुश रखने वाला, ज़रूरत पड़ने पर सबसे खुश।"
+  },
+  "desc": "Your favourite block of chocolate. (As a quick aside, her name in your mouth is a quaint and hot little blob of sweet tasting glue that bonds her to her good friends very strongly, and she’s only too sweet about 14% of the time.)"
+ },
+ {
+  "id": "spasm-amelia",
+  "kind": "name",
+  "name": "Amelia",
+  "gender": "F",
+  "type": {
+   "en": "The Achiever",
+   "zh": "成就者",
+   "hi": "उपलब्धि पाने वाला"
+  },
+  "adv": {
+   "en": "The Curious",
+   "zh": "好奇型",
+   "hi": "जिज्ञासु"
+  },
+  "advLine": {
+   "en": "Open to suggestions, within reason.",
+   "zh": "愿意尝试新建议，但有分寸。",
+   "hi": "सुझावों के लिए खुला, एक हद तक।"
+  },
+  "typeLine": {
+   "en": "Driven, adaptable and image-conscious, built for success.",
+   "zh": "有冲劲、适应力强、注重形象，天生为成功而生。",
+   "hi": "मेहनती, लचीला और छवि का ध्यान रखने वाला, सफलता के लिए बना।"
+  },
+  "desc": "As a vast expanse of North Australian desert, Amelia rhymes with “Aaah, Christ it’s hot...” Not much grows there and not much wants to. If you intend to visit I’d take plenty of water and definitely tell someone where you’re headed. Bon voyage. (Which is to say, Amelia is a skilled, determined and intensely independent woman.)"
+ },
+ {
+  "id": "spasm-lachlan",
+  "kind": "name",
+  "name": "Lachlan",
+  "gender": "M",
+  "type": {
+   "en": "The Individualist",
+   "zh": "个人主义者",
+   "hi": "व्यक्तिवादी"
+  },
+  "adv": {
+   "en": "The Steady",
+   "zh": "稳定型",
+   "hi": "स्थिर"
+  },
+  "advLine": {
+   "en": "Affectionate, reliable, and in no particular hurry.",
+   "zh": "深情、可靠，而且一点也不着急。",
+   "hi": "प्यार भरा, भरोसेमंद, और कोई जल्दी नहीं।"
+  },
+  "typeLine": {
+   "en": "Sensitive, expressive and self-aware, sometimes moody.",
+   "zh": "敏感、善于表达、有自知之明，偶尔情绪化。",
+   "hi": "संवेदनशील, अभिव्यक्त करने वाला और आत्म-जागरूक, कभी-कभी मूडी।"
+  },
+  "desc": "Well educated and healthy, Lachlan is a polite man who never does wrong by others."
+ },
+ {
+  "id": "spasm-jack",
+  "kind": "name",
+  "name": "Jack",
+  "gender": "M",
+  "type": {
+   "en": "The Challenger",
+   "zh": "挑战者",
+   "hi": "चुनौती देने वाला"
+  },
+  "adv": {
+   "en": "The Steady",
+   "zh": "稳定型",
+   "hi": "स्थिर"
+  },
+  "advLine": {
+   "en": "Affectionate, reliable, and in no particular hurry.",
+   "zh": "深情、可靠，而且一点也不着急。",
+   "hi": "प्यार भरा, भरोसेमंद, और कोई जल्दी नहीं।"
+  },
+  "typeLine": {
+   "en": "Self-confident, decisive and protective, does not back down.",
+   "zh": "自信、果断、有保护欲，从不退让。",
+   "hi": "आत्मविश्वासी, निर्णायक और रक्षक, पीछे नहीं हटता।"
+  },
+  "desc": "As one of life’s great experiences, Jack is the name given to the phenomenon of a parcel arriving unexpectedly in the mail from a good friend. Outstanding. (Note: Jack is another Child Nightmare.)"
+ },
+ {
+  "id": "spasm-oliver",
+  "kind": "name",
+  "name": "Oliver",
+  "gender": "M",
+  "type": {
+   "en": "The Reformer",
+   "zh": "完美主义者",
+   "hi": "सुधारक"
+  },
+  "adv": {
+   "en": "The Steady",
+   "zh": "稳定型",
+   "hi": "स्थिर"
+  },
+  "advLine": {
+   "en": "Affectionate, reliable, and in no particular hurry.",
+   "zh": "深情、可靠，而且一点也不着急。",
+   "hi": "प्यार भरा, भरोसेमंद, और कोई जल्दी नहीं।"
+  },
+  "typeLine": {
+   "en": "Principled, purposeful and self-controlled, with a strong sense of right and wrong.",
+   "zh": "有原则、有目标、自律，是非观念很强。",
+   "hi": "सिद्धांतवादी, उद्देश्यपूर्ण और संयमी, सही-गलत की गहरी समझ।"
+  },
+  "desc": "Oliver is serious, compassionate and sensitive but is it a front? Melodramatic when it comes to matters of love, Oliver is in his element when it rains for days because it means he doesn't have to leave the house. (He hates direct sunlight.) However, they make excellent DJs solely for the fact that they don't go outside very much, so we all benefit."
+ },
+ {
+  "id": "spasm-charlotte",
+  "kind": "name",
+  "name": "Charlotte",
+  "gender": "F",
+  "type": {
+   "en": "The Achiever",
+   "zh": "成就者",
+   "hi": "उपलब्धि पाने वाला"
+  },
+  "adv": {
+   "en": "The Adventurer",
+   "zh": "冒险型",
+   "hi": "साहसी"
+  },
+  "advLine": {
+   "en": "Keen, inventive and rarely short of ideas.",
+   "zh": "热情、有创意，点子很少用完。",
+   "hi": "उत्सुक, आविष्कारशील और विचारों की कमी नहीं।"
+  },
+  "typeLine": {
+   "en": "Driven, adaptable and image-conscious, built for success.",
+   "zh": "有冲劲、适应力强、注重形象，天生为成功而生。",
+   "hi": "मेहनती, लचीला और छवि का ध्यान रखने वाला, सफलता के लिए बना।"
+  },
+  "desc": "Blessed with incredible luck, both perfect and farcical, Charlotte is a gifted lover, sister and partier, who enjoys nothing more than sitting around at an outdoor restaurant with her multitude of friends, while they feast on good food and wine in the summer sun. Outstanding performance, Miss Charlotte."
+ },
+ {
+  "id": "spasm-noah",
+  "kind": "name",
+  "name": "Noah",
+  "gender": "M",
+  "type": {
+   "en": "The Achiever",
+   "zh": "成就者",
+   "hi": "उपलब्धि पाने वाला"
+  },
+  "adv": {
+   "en": "The Curious",
+   "zh": "好奇型",
+   "hi": "जिज्ञासु"
+  },
+  "advLine": {
+   "en": "Open to suggestions, within reason.",
+   "zh": "愿意尝试新建议，但有分寸。",
+   "hi": "सुझावों के लिए खुला, एक हद तक।"
+  },
+  "typeLine": {
+   "en": "Driven, adaptable and image-conscious, built for success.",
+   "zh": "有冲劲、适应力强、注重形象，天生为成功而生。",
+   "hi": "मेहनती, लचीला और छवि का ध्यान रखने वाला, सफलता के लिए बना।"
+  },
+  "desc": "His name leaves your mouth and swirls around like a puff of disappearing smoke and Noah is therefore hard to get to know, but he is an intense soul who thinks a hell of a lot and he comes from a generation that feel entitled to be blissfully happy 24/7. (Note: 57% of the time Noah is an aspiring artist, he wears lots of black and loves being viewed as something of a hipster, though he’d never admit it)."
+ },
+ {
+  "id": "spasm-william",
+  "kind": "name",
+  "name": "William",
+  "gender": "M",
+  "type": {
+   "en": "The Helper",
+   "zh": "助人者",
+   "hi": "सहायक"
+  },
+  "adv": {
+   "en": "The Homebody",
+   "zh": "宅家型",
+   "hi": "घरेलू"
+  },
+  "advLine": {
+   "en": "Prefers a cup of tea and an early night.",
+   "zh": "更喜欢一杯茶和早点睡觉。",
+   "hi": "एक कप चाय और जल्दी सोना पसंद।"
+  },
+  "typeLine": {
+   "en": "Warm, generous and people-pleasing, happiest when needed.",
+   "zh": "热情、慷慨、乐于讨好别人，被需要时最开心。",
+   "hi": "गर्मजोशी भरा, उदार और सबको खुश रखने वाला, ज़रूरत पड़ने पर सबसे खुश।"
+  },
+  "desc": "A sage who has seen and done it all; war, love, family, everything. Now that he’s an old man he likes to sit outside in the morning sun, where he reads the paper and quietly reminisces about his wonderful life that is coming to a close."
+ },
+ {
+  "id": "spasm-isla",
+  "kind": "name",
+  "name": "Isla",
+  "gender": "F",
+  "type": {
+   "en": "The Enthusiast",
+   "zh": "享乐者",
+   "hi": "उत्साही"
+  },
+  "adv": {
+   "en": "The Explorer",
+   "zh": "探险家",
+   "hi": "खोजकर्ता"
+  },
+  "advLine": {
+   "en": "Has a Play Cupboard, and is not afraid to use it.",
+   "zh": "有一个\"玩具柜\"，而且敢用。",
+   "hi": "एक \"प्ले कपबोर्ड\" है, और इस्तेमाल करने से डरता नहीं।"
+  },
+  "typeLine": {
+   "en": "Spontaneous, versatile and fun-seeking, allergic to boredom.",
+   "zh": "随性、多才多艺、爱找乐子，最怕无聊。",
+   "hi": "सहज, बहुमुखी और मौज-मस्ती पसंद, ऊब से चिढ़।"
+  },
+  "desc": "Rarely given to life's drudgeries, Isla is a harmonious soul who leans ever-so-gently in the direction of the future. By nature therefore she is optimistic and caring, sexy and fun-loving. Her name is often used by Buddhist monks as a mantra which induces calm although male monks can be easily distracted by her good looks. For as the French attest, Isla is tres sexy."
+ },
+ {
+  "id": "spasm-ava",
+  "kind": "name",
+  "name": "Ava",
+  "gender": "F",
+  "type": {
+   "en": "The Peacemaker",
+   "zh": "和平者",
+   "hi": "शांतिदूत"
+  },
+  "adv": {
+   "en": "The Steady",
+   "zh": "稳定型",
+   "hi": "स्थिर"
+  },
+  "advLine": {
+   "en": "Affectionate, reliable, and in no particular hurry.",
+   "zh": "深情、可靠，而且一点也不着急。",
+   "hi": "प्यार भरा, भरोसेमंद, और कोई जल्दी नहीं।"
+  },
+  "typeLine": {
+   "en": "Easygoing, accepting and reassuring, avoids conflict at all costs.",
+   "zh": "随和、包容、让人安心，不惜一切避免冲突。",
+   "hi": "सरल, स्वीकार करने वाला और भरोसा देने वाला, हर हाल में झगड़े से बचता है।"
+  },
+  "desc": "In theory, Ava is dramatic and unselfconscious but, in reality, she is very thoughtful and just a little bit shy. Some advice from the commentary box Ava, after you get in to university, take at least a year off at least and see how you feel about it then. People are in a hurry these days and there is no reason you should be."
+ },
+ {
+  "id": "spasm-chloe",
+  "kind": "name",
+  "name": "Chloe",
+  "gender": "F",
+  "type": {
+   "en": "The Loyalist",
+   "zh": "忠诚者",
+   "hi": "वफ़ादार"
+  },
+  "adv": {
+   "en": "The Adventurer",
+   "zh": "冒险型",
+   "hi": "साहसी"
+  },
+  "advLine": {
+   "en": "Keen, inventive and rarely short of ideas.",
+   "zh": "热情、有创意，点子很少用完。",
+   "hi": "उत्सुक, आविष्कारशील और विचारों की कमी नहीं।"
+  },
+  "typeLine": {
+   "en": "Committed, responsible and security-minded, quick to spot trouble.",
+   "zh": "忠诚、负责、重视安全感，善于发现麻烦。",
+   "hi": "प्रतिबद्ध, ज़िम्मेदार और सुरक्षा का ध्यान रखने वाला, मुसीबत जल्दी भाँप लेता है।"
+  },
+  "desc": "Chloe is a tan coloured calf that gulps down milk faster than her mum can make it. (i.e: Chloe is optimistic, she has fun and she doesn’t want to fuck about.)"
+ },
+ {
+  "id": "spasm-ella",
+  "kind": "name",
+  "name": "Ella",
+  "gender": "F",
+  "type": {
+   "en": "The Reformer",
+   "zh": "完美主义者",
+   "hi": "सुधारक"
+  },
+  "adv": {
+   "en": "The Curious",
+   "zh": "好奇型",
+   "hi": "जिज्ञासु"
+  },
+  "advLine": {
+   "en": "Open to suggestions, within reason.",
+   "zh": "愿意尝试新建议，但有分寸。",
+   "hi": "सुझावों के लिए खुला, एक हद तक।"
+  },
+  "typeLine": {
+   "en": "Principled, purposeful and self-controlled, with a strong sense of right and wrong.",
+   "zh": "有原则、有目标、自律，是非观念很强。",
+   "hi": "सिद्धांतवादी, उद्देश्यपूर्ण और संयमी, सही-गलत की गहरी समझ।"
+  },
+  "desc": "Ella rhymes with, “Yeah...whaddaya want?” \nAnd it takes a lot of energy for her just to say it, let alone act on the answer, which she will only if she thinks she needs to. Don’t waste her time with trivial tasks."
+ },
+ {
+  "id": "spasm-james",
+  "kind": "name",
+  "name": "James",
+  "gender": "M",
+  "type": {
+   "en": "The Individualist",
+   "zh": "个人主义者",
+   "hi": "व्यक्तिवादी"
+  },
+  "adv": {
+   "en": "The Adventurer",
+   "zh": "冒险型",
+   "hi": "साहसी"
+  },
+  "advLine": {
+   "en": "Keen, inventive and rarely short of ideas.",
+   "zh": "热情、有创意，点子很少用完。",
+   "hi": "उत्सुक, आविष्कारशील और विचारों की कमी नहीं।"
+  },
+  "typeLine": {
+   "en": "Sensitive, expressive and self-aware, sometimes moody.",
+   "zh": "敏感、善于表达、有自知之明，偶尔情绪化。",
+   "hi": "संवेदनशील, अभिव्यक्त करने वाला और आत्म-जागरूक, कभी-कभी मूडी।"
+  },
+  "desc": "A master of disguise and one of the Enigmas. Fiendishly clever, the only thing he won’t do is dig holes, although he does loathe all forms of menial labour. Occasionally very serious, rarely flippant and often the funniest person in a room, he always keeps a little in reserve. This is the James’ way."
+ },
+ {
+  "id": "spasm-zoe",
+  "kind": "name",
+  "name": "Zoe",
+  "gender": "F",
+  "type": {
+   "en": "The Investigator",
+   "zh": "探索者",
+   "hi": "खोजी"
+  },
+  "adv": {
+   "en": "The Curious",
+   "zh": "好奇型",
+   "hi": "जिज्ञासु"
+  },
+  "advLine": {
+   "en": "Open to suggestions, within reason.",
+   "zh": "愿意尝试新建议，但有分寸。",
+   "hi": "सुझावों के लिए खुला, एक हद तक।"
+  },
+  "typeLine": {
+   "en": "Curious, private and inventive, more at home with ideas than small talk.",
+   "zh": "好奇、注重隐私、富有创意，比起闲聊更喜欢想法。",
+   "hi": "जिज्ञासु, निजी और आविष्कारशील, गपशप से ज़्यादा विचारों में सहज।"
+  },
+  "desc": "When she’s not a princess-in-waiting, she’s a princess-proper. Everyone flippantly assumes she is conceited and arrogant but they’d never tell her because, deep down, if they stopped and thought about it, they’d know that this is untrue and that this news would kill her if she ever found out.  Zoe is never that nasty."
+ },
+ {
+  "id": "spasm-ethan",
+  "kind": "name",
+  "name": "Ethan",
+  "gender": "M",
+  "type": {
+   "en": "The Helper",
+   "zh": "助人者",
+   "hi": "सहायक"
+  },
+  "adv": {
+   "en": "The Curious",
+   "zh": "好奇型",
+   "hi": "जिज्ञासु"
+  },
+  "advLine": {
+   "en": "Open to suggestions, within reason.",
+   "zh": "愿意尝试新建议，但有分寸。",
+   "hi": "सुझावों के लिए खुला, एक हद तक।"
+  },
+  "typeLine": {
+   "en": "Warm, generous and people-pleasing, happiest when needed.",
+   "zh": "热情、慷慨、乐于讨好别人，被需要时最开心。",
+   "hi": "गर्मजोशी भरा, उदार और सबको खुश रखने वाला, ज़रूरत पड़ने पर सबसे खुश।"
+  },
+  "desc": "“Eee – than” rhymes with “Not – fair”. As a serious young man who lacks the ability to grow any kind of facial hair, the only avenue for Ethan to look older or serious, therefore, is to frown constantly. But dont let that dissuade you. Ethan is a lovely, gentle fellow."
+ },
+ {
+  "id": "spasm-harper",
+  "kind": "name",
+  "name": "Harper",
+  "gender": "F",
+  "type": {
+   "en": "The Reformer",
+   "zh": "完美主义者",
+   "hi": "सुधारक"
+  },
+  "adv": {
+   "en": "The Homebody",
+   "zh": "宅家型",
+   "hi": "घरेलू"
+  },
+  "advLine": {
+   "en": "Prefers a cup of tea and an early night.",
+   "zh": "更喜欢一杯茶和早点睡觉。",
+   "hi": "एक कप चाय और जल्दी सोना पसंद।"
+  },
+  "typeLine": {
+   "en": "Principled, purposeful and self-controlled, with a strong sense of right and wrong.",
+   "zh": "有原则、有目标、自律，是非观念很强。",
+   "hi": "सिद्धांतवादी, उद्देश्यपूर्ण और संयमी, सही-गलत की गहरी समझ।"
+  },
+  "desc": "Harper loves the idea of the spotlight until she's in it."
+ },
+ {
+  "id": "spasm-max",
+  "kind": "name",
+  "name": "Max",
+  "gender": "M",
+  "type": {
+   "en": "The Loyalist",
+   "zh": "忠诚者",
+   "hi": "वफ़ादार"
+  },
+  "adv": {
+   "en": "The Adventurer",
+   "zh": "冒险型",
+   "hi": "साहसी"
+  },
+  "advLine": {
+   "en": "Keen, inventive and rarely short of ideas.",
+   "zh": "热情、有创意，点子很少用完。",
+   "hi": "उत्सुक, आविष्कारशील और विचारों की कमी नहीं।"
+  },
+  "typeLine": {
+   "en": "Committed, responsible and security-minded, quick to spot trouble.",
+   "zh": "忠诚、负责、重视安全感，善于发现麻烦。",
+   "hi": "प्रतिबद्ध, ज़िम्मेदार और सुरक्षा का ध्यान रखने वाला, मुसीबत जल्दी भाँप लेता है।"
+  },
+  "desc": "This boy is blessed with the letter x in his name that fits in with those around it in an incredibly powerful way. As a result, Max is a wonderfully unusual human being: He is charismatic, sexy and determined, and things just seem to happen when he’s around."
+ },
+ {
+  "id": "spasm-hudson",
+  "kind": "name",
+  "name": "Hudson",
+  "gender": "M",
+  "type": {
+   "en": "The Helper",
+   "zh": "助人者",
+   "hi": "सहायक"
+  },
+  "adv": {
+   "en": "The Explorer",
+   "zh": "探险家",
+   "hi": "खोजकर्ता"
+  },
+  "advLine": {
+   "en": "Has a Play Cupboard, and is not afraid to use it.",
+   "zh": "有一个\"玩具柜\"，而且敢用。",
+   "hi": "एक \"प्ले कपबोर्ड\" है, और इस्तेमाल करने से डरता नहीं।"
+  },
+  "typeLine": {
+   "en": "Warm, generous and people-pleasing, happiest when needed.",
+   "zh": "热情、慷慨、乐于讨好别人，被需要时最开心。",
+   "hi": "गर्मजोशी भरा, उदार और सबको खुश रखने वाला, ज़रूरत पड़ने पर सबसे खुश।"
+  },
+  "desc": "Hudson is handsome (kind of) and funny (hopefully), but the rumours about him being a brooding egomaniac are grossly overstated. Okay, we admit, there may be one or two of them out there in the wild who exhibit this trait, but Hudson is actually quite a sensitive young man. We urge  you to bear this in mind and just give him a bit more time."
+ },
+ {
+  "id": "spasm-matilda",
+  "kind": "name",
+  "name": "Matilda",
+  "gender": "F",
+  "type": {
+   "en": "The Loyalist",
+   "zh": "忠诚者",
+   "hi": "वफ़ादार"
+  },
+  "adv": {
+   "en": "The Homebody",
+   "zh": "宅家型",
+   "hi": "घरेलू"
+  },
+  "advLine": {
+   "en": "Prefers a cup of tea and an early night.",
+   "zh": "更喜欢一杯茶和早点睡觉。",
+   "hi": "एक कप चाय और जल्दी सोना पसंद।"
+  },
+  "typeLine": {
+   "en": "Committed, responsible and security-minded, quick to spot trouble.",
+   "zh": "忠诚、负责、重视安全感，善于发现麻烦。",
+   "hi": "प्रतिबद्ध, ज़िम्मेदार और सुरक्षा का ध्यान रखने वाला, मुसीबत जल्दी भाँप लेता है।"
+  },
+  "desc": "Matilda is too bloody nice and wonderful for her own good."
+ },
+ {
+  "id": "spasm-sarah",
+  "kind": "name",
+  "name": "Sarah",
+  "gender": "F",
+  "type": {
+   "en": "The Helper",
+   "zh": "助人者",
+   "hi": "सहायक"
+  },
+  "adv": {
+   "en": "The Adventurer",
+   "zh": "冒险型",
+   "hi": "साहसी"
+  },
+  "advLine": {
+   "en": "Keen, inventive and rarely short of ideas.",
+   "zh": "热情、有创意，点子很少用完。",
+   "hi": "उत्सुक, आविष्कारशील और विचारों की कमी नहीं।"
+  },
+  "typeLine": {
+   "en": "Warm, generous and people-pleasing, happiest when needed.",
+   "zh": "热情、慷慨、乐于讨好别人，被需要时最开心。",
+   "hi": "गर्मजोशी भरा, उदार और सबको खुश रखने वाला, ज़रूरत पड़ने पर सबसे खुश।"
+  },
+  "desc": "A prototype model of perfection. She tries not to offend people but sometimes it can’t be helped. Thoughtful, philosophical, generous and very sexy on her day, Sarah is generally an impatient cook."
+ },
+ {
+  "id": "spasm-michael",
+  "kind": "name",
+  "name": "Michael",
+  "gender": "M",
+  "type": {
+   "en": "The Peacemaker",
+   "zh": "和平者",
+   "hi": "शांतिदूत"
+  },
+  "adv": {
+   "en": "The Steady",
+   "zh": "稳定型",
+   "hi": "स्थिर"
+  },
+  "advLine": {
+   "en": "Affectionate, reliable, and in no particular hurry.",
+   "zh": "深情、可靠，而且一点也不着急。",
+   "hi": "प्यार भरा, भरोसेमंद, और कोई जल्दी नहीं।"
+  },
+  "typeLine": {
+   "en": "Easygoing, accepting and reassuring, avoids conflict at all costs.",
+   "zh": "随和、包容、让人安心，不惜一切避免冲突。",
+   "hi": "सरल, स्वीकार करने वाला और भरोसा देने वाला, हर हाल में झगड़े से बचता है।"
+  },
+  "desc": "Catholic school boy. Political advisor/fundraiser. Head engineer. Chief Justice. Airline pilot.....he’s in there somewhere*. \n\n*(ie- he’s organised, he’s smart and he’s reasonably conservative.)"
+ },
+ {
+  "id": "spasm-david",
+  "kind": "name",
+  "name": "David",
+  "gender": "M",
+  "type": {
+   "en": "The Peacemaker",
+   "zh": "和平者",
+   "hi": "शांतिदूत"
+  },
+  "adv": {
+   "en": "The Curious",
+   "zh": "好奇型",
+   "hi": "जिज्ञासु"
+  },
+  "advLine": {
+   "en": "Open to suggestions, within reason.",
+   "zh": "愿意尝试新建议，但有分寸。",
+   "hi": "सुझावों के लिए खुला, एक हद तक।"
+  },
+  "typeLine": {
+   "en": "Easygoing, accepting and reassuring, avoids conflict at all costs.",
+   "zh": "随和、包容、让人安心，不惜一切避免冲突。",
+   "hi": "सरल, स्वीकार करने वाला और भरोसा देने वाला, हर हाल में झगड़े से बचता है।"
+  },
+  "desc": "David is more serious than he appears because the heavy D’s at both ends weigh his name down like the legs of a North Sea oil platform, and to this end he may be too deep and sensitive for his own good. However, the ‘V’ in the middle provides a powerful launch pad for virtually anything. We wish him well."
+ },
+ {
+  "id": "spasm-emma",
+  "kind": "name",
+  "name": "Emma",
+  "gender": "F",
+  "type": {
+   "en": "The Enthusiast",
+   "zh": "享乐者",
+   "hi": "उत्साही"
+  },
+  "adv": {
+   "en": "The Adventurer",
+   "zh": "冒险型",
+   "hi": "साहसी"
+  },
+  "advLine": {
+   "en": "Keen, inventive and rarely short of ideas.",
+   "zh": "热情、有创意，点子很少用完。",
+   "hi": "उत्सुक, आविष्कारशील और विचारों की कमी नहीं।"
+  },
+  "typeLine": {
+   "en": "Spontaneous, versatile and fun-seeking, allergic to boredom.",
+   "zh": "随性、多才多艺、爱找乐子，最怕无聊。",
+   "hi": "सहज, बहुमुखी और मौज-मस्ती पसंद, ऊब से चिढ़।"
+  },
+  "desc": "Like the surface of a swollen river after the monsoon, she’s smooth and bubbling on the surface, but all those m’s are almost too perfect to be true because beneath them is a chaotic riverbed of drama and complexity. Befriend one and you must ask yourself the question: Can I swim?"
+ },
+ {
+  "id": "spasm-daniel",
+  "kind": "name",
+  "name": "Daniel",
+  "gender": "M",
+  "type": {
+   "en": "The Peacemaker",
+   "zh": "和平者",
+   "hi": "शांतिदूत"
+  },
+  "adv": {
+   "en": "The Curious",
+   "zh": "好奇型",
+   "hi": "जिज्ञासु"
+  },
+  "advLine": {
+   "en": "Open to suggestions, within reason.",
+   "zh": "愿意尝试新建议，但有分寸。",
+   "hi": "सुझावों के लिए खुला, एक हद तक।"
+  },
+  "typeLine": {
+   "en": "Easygoing, accepting and reassuring, avoids conflict at all costs.",
+   "zh": "随和、包容、让人安心，不惜一切避免冲突。",
+   "hi": "सरल, स्वीकार करने वाला और भरोसा देने वाला, हर हाल में झगड़े से बचता है।"
+  },
+  "desc": "A clever and gentle-natured man at his core, Daniel may not be the last person you’d want next to you in a life-and-death situation and the last I heard he was answering telephones in the customer service department for most of the major banks. But, and it's a rather important 'but', Daniel does carry a morbid edge sometimes – a secret garden, if you will, that provides him with a steely gaze if things get really hairy."
+ },
+ {
+  "id": "spasm-josh",
+  "kind": "name",
+  "name": "Josh",
+  "gender": "M",
+  "type": {
+   "en": "The Individualist",
+   "zh": "个人主义者",
+   "hi": "व्यक्तिवादी"
+  },
+  "adv": {
+   "en": "The Homebody",
+   "zh": "宅家型",
+   "hi": "घरेलू"
+  },
+  "advLine": {
+   "en": "Prefers a cup of tea and an early night.",
+   "zh": "更喜欢一杯茶和早点睡觉。",
+   "hi": "एक कप चाय और जल्दी सोना पसंद।"
+  },
+  "typeLine": {
+   "en": "Sensitive, expressive and self-aware, sometimes moody.",
+   "zh": "敏感、善于表达、有自知之明，偶尔情绪化。",
+   "hi": "संवेदनशील, अभिव्यक्त करने वाला और आत्म-जागरूक, कभी-कभी मूडी।"
+  },
+  "desc": "Unexpectedly hilarious, secretly competitive and sometimes understated, Josh has the capacity to outmanoeuvre almost any opponent. It’s not that he’s the brightest spark in the pack, he’s not, though he’s no village idiot either, but he combines a nice mix of persistence, guile and humour. (Note: If he’s under 10 years of age he is a bloody nightmare.)"
+ },
+ {
+  "id": "spasm-kate",
+  "kind": "name",
+  "name": "Kate",
+  "gender": "F",
+  "type": {
+   "en": "The Enthusiast",
+   "zh": "享乐者",
+   "hi": "उत्साही"
+  },
+  "adv": {
+   "en": "The Adventurer",
+   "zh": "冒险型",
+   "hi": "साहसी"
+  },
+  "advLine": {
+   "en": "Keen, inventive and rarely short of ideas.",
+   "zh": "热情、有创意，点子很少用完。",
+   "hi": "उत्सुक, आविष्कारशील और विचारों की कमी नहीं।"
+  },
+  "typeLine": {
+   "en": "Spontaneous, versatile and fun-seeking, allergic to boredom.",
+   "zh": "随性、多才多艺、爱找乐子，最怕无聊。",
+   "hi": "सहज, बहुमुखी और मौज-मस्ती पसंद, ऊब से चिढ़।"
+  },
+  "desc": "I’d check for rocks first, but Kate is the name of the breath you take before diving into a perfect blue sea. If it’s a good day you’ll see the rocks, no worries, and if it’s a really good day then she’ll take your breath away. No question."
+ },
+ {
+  "id": "spasm-ben",
+  "kind": "name",
+  "name": "Ben",
+  "gender": "M",
+  "type": {
+   "en": "The Loyalist",
+   "zh": "忠诚者",
+   "hi": "वफ़ादार"
+  },
+  "adv": {
+   "en": "The Adventurer",
+   "zh": "冒险型",
+   "hi": "साहसी"
+  },
+  "advLine": {
+   "en": "Keen, inventive and rarely short of ideas.",
+   "zh": "热情、有创意，点子很少用完。",
+   "hi": "उत्सुक, आविष्कारशील और विचारों की कमी नहीं।"
+  },
+  "typeLine": {
+   "en": "Committed, responsible and security-minded, quick to spot trouble.",
+   "zh": "忠诚、负责、重视安全感，善于发现麻烦。",
+   "hi": "प्रतिबद्ध, ज़िम्मेदार और सुरक्षा का ध्यान रखने वाला, मुसीबत जल्दी भाँप लेता है।"
+  },
+  "desc": "Deep in a shallow kind of way, Ben inhabits the role of a loner more than you might think. He may not be the life of the party although he’s not always predictable, either, and he’d definitely suffer at the hands of an interrogator for longer than most."
+ },
+ {
+  "id": "spasm-tom",
+  "kind": "name",
+  "name": "Tom",
+  "gender": "M",
+  "type": {
+   "en": "The Achiever",
+   "zh": "成就者",
+   "hi": "उपलब्धि पाने वाला"
+  },
+  "adv": {
+   "en": "The Curious",
+   "zh": "好奇型",
+   "hi": "जिज्ञासु"
+  },
+  "advLine": {
+   "en": "Open to suggestions, within reason.",
+   "zh": "愿意尝试新建议，但有分寸。",
+   "hi": "सुझावों के लिए खुला, एक हद तक।"
+  },
+  "typeLine": {
+   "en": "Driven, adaptable and image-conscious, built for success.",
+   "zh": "有冲劲、适应力强、注重形象，天生为成功而生。",
+   "hi": "मेहनती, लचीला और छवि का ध्यान रखने वाला, सफलता के लिए बना।"
+  },
+  "desc": "While rarely a genius, Tom is a truly good person who is ideal in his role as a big protective brother. (Unless he is unusually small in stature, in which case it’s a different story, and one that tells of speed and ambition.)"
+ },
+ {
+  "id": "spasm-sam",
+  "kind": "name",
+  "name": "Sam",
+  "gender": "M",
+  "type": {
+   "en": "The Helper",
+   "zh": "助人者",
+   "hi": "सहायक"
+  },
+  "adv": {
+   "en": "The Curious",
+   "zh": "好奇型",
+   "hi": "जिज्ञासु"
+  },
+  "advLine": {
+   "en": "Open to suggestions, within reason.",
+   "zh": "愿意尝试新建议，但有分寸。",
+   "hi": "सुझावों के लिए खुला, एक हद तक।"
+  },
+  "typeLine": {
+   "en": "Warm, generous and people-pleasing, happiest when needed.",
+   "zh": "热情、慷慨、乐于讨好别人，被需要时最开心。",
+   "hi": "गर्मजोशी भरा, उदार और सबको खुश रखने वाला, ज़रूरत पड़ने पर सबसे खुश।"
+  },
+  "desc": "The name of the human being inside Humphrey B. Bear or Big Bird, if you know either of them. In essence, Sam is funny and friendly, and he can act. Better than that, actually, he doesn’t have a nasty bone in his body."
+ },
+ {
+  "id": "spasm-evie",
+  "kind": "name",
+  "name": "Evie",
+  "gender": "F",
+  "type": {
+   "en": "The Enthusiast",
+   "zh": "享乐者",
+   "hi": "उत्साही"
+  },
+  "adv": {
+   "en": "The Curious",
+   "zh": "好奇型",
+   "hi": "जिज्ञासु"
+  },
+  "advLine": {
+   "en": "Open to suggestions, within reason.",
+   "zh": "愿意尝试新建议，但有分寸。",
+   "hi": "सुझावों के लिए खुला, एक हद तक।"
+  },
+  "typeLine": {
+   "en": "Spontaneous, versatile and fun-seeking, allergic to boredom.",
+   "zh": "随性、多才多艺、爱找乐子，最怕无聊。",
+   "hi": "सहज, बहुमुखी और मौज-मस्ती पसंद, ऊब से चिढ़।"
+  },
+  "desc": "Evie's heart is in the middle of her body and at the centre of her life. She'd never work for the military, for example, and if she did it'd only be as a Colonel in charge of a humanitarian aid effort after some natural disaster or other. Evie has a large number of wonderful friends but it's not all Bible studies and biscuits. If you're a bit glum and want to party, Evie can do that too, because this girl is able to devote herself to a cause. She's here to help, don't forget."
+ },
+ {
+  "id": "spasm-couple-chloe-brad",
+  "kind": "couple",
+  "a": {
+   "name": "Chloe",
+   "gender": "F",
+   "type": {
+    "en": "The Loyalist",
+    "zh": "忠诚者",
+    "hi": "वफ़ादार"
+   },
+   "adv": {
+    "en": "The Adventurer",
+    "zh": "冒险型",
+    "hi": "साहसी"
+   },
+   "advLine": {
+    "en": "Keen, inventive and rarely short of ideas.",
+    "zh": "热情、有创意，点子很少用完。",
+    "hi": "उत्सुक, आविष्कारशील और विचारों की कमी नहीं।"
+   },
+   "typeLine": {
+    "en": "Committed, responsible and security-minded, quick to spot trouble.",
+    "zh": "忠诚、负责、重视安全感，善于发现麻烦。",
+    "hi": "प्रतिबद्ध, ज़िम्मेदार और सुरक्षा का ध्यान रखने वाला, मुसीबत जल्दी भाँप लेता है।"
+   }
+  },
+  "b": {
+   "name": "Brad",
+   "gender": "M",
+   "type": {
+    "en": "The Individualist",
+    "zh": "个人主义者",
+    "hi": "व्यक्तिवादी"
+   },
+   "adv": {
+    "en": "The Adventurer",
+    "zh": "冒险型",
+    "hi": "साहसी"
+   },
+   "advLine": {
+    "en": "Keen, inventive and rarely short of ideas.",
+    "zh": "热情、有创意，点子很少用完。",
+    "hi": "उत्सुक, आविष्कारशील और विचारों की कमी नहीं।"
+   },
+   "typeLine": {
+    "en": "Sensitive, expressive and self-aware, sometimes moody.",
+    "zh": "敏感、善于表达、有自知之明，偶尔情绪化。",
+    "hi": "संवेदनशील, अभिव्यक्त करने वाला और आत्म-जागरूक, कभी-कभी मूडी।"
+   }
+  },
+  "couple": 1,
+  "bedroom": 1,
+  "text": "Who needs a running routine when you’re at it 8-9 times every week? Are we exaggerating? Well, maybe, maybe not, but these two role play, they dress up, they might even tie each other up. Either way, they go through a lot of oil, some of which even tastes good, and bedroom boredom doesn’t exist."
+ },
+ {
+  "id": "spasm-couple-chloe-josh",
+  "kind": "couple",
+  "a": {
+   "name": "Chloe",
+   "gender": "F",
+   "type": {
+    "en": "The Loyalist",
+    "zh": "忠诚者",
+    "hi": "वफ़ादार"
+   },
+   "adv": {
+    "en": "The Adventurer",
+    "zh": "冒险型",
+    "hi": "साहसी"
+   },
+   "advLine": {
+    "en": "Keen, inventive and rarely short of ideas.",
+    "zh": "热情、有创意，点子很少用完。",
+    "hi": "उत्सुक, आविष्कारशील और विचारों की कमी नहीं।"
+   },
+   "typeLine": {
+    "en": "Committed, responsible and security-minded, quick to spot trouble.",
+    "zh": "忠诚、负责、重视安全感，善于发现麻烦。",
+    "hi": "प्रतिबद्ध, ज़िम्मेदार और सुरक्षा का ध्यान रखने वाला, मुसीबत जल्दी भाँप लेता है।"
+   }
+  },
+  "b": {
+   "name": "Josh",
+   "gender": "M",
+   "type": {
+    "en": "The Individualist",
+    "zh": "个人主义者",
+    "hi": "व्यक्तिवादी"
+   },
+   "adv": {
+    "en": "The Homebody",
+    "zh": "宅家型",
+    "hi": "घरेलू"
+   },
+   "advLine": {
+    "en": "Prefers a cup of tea and an early night.",
+    "zh": "更喜欢一杯茶和早点睡觉。",
+    "hi": "एक कप चाय और जल्दी सोना पसंद।"
+   },
+   "typeLine": {
+    "en": "Sensitive, expressive and self-aware, sometimes moody.",
+    "zh": "敏感、善于表达、有自知之明，偶尔情绪化。",
+    "hi": "संवेदनशील, अभिव्यक्त करने वाला और आत्म-जागरूक, कभी-कभी मूडी।"
+   }
+  },
+  "couple": 1,
+  "bedroom": 0.4,
+  "text": "Imagining these two in bed is, metaphorically, similar to imagining a Great Dane trying to make love with a Silky Terrier. Yes, they’re both canines and theoretically they could have fun if they were so inclined, but something is amiss. What we need here is a metaphorical table to somehow get them on the same level. Good luck."
+ },
+ {
+  "id": "spasm-couple-emma-james",
+  "kind": "couple",
+  "a": {
+   "name": "Emma",
+   "gender": "F",
+   "type": {
+    "en": "The Enthusiast",
+    "zh": "享乐者",
+    "hi": "उत्साही"
+   },
+   "adv": {
+    "en": "The Adventurer",
+    "zh": "冒险型",
+    "hi": "साहसी"
+   },
+   "advLine": {
+    "en": "Keen, inventive and rarely short of ideas.",
+    "zh": "热情、有创意，点子很少用完。",
+    "hi": "उत्सुक, आविष्कारशील और विचारों की कमी नहीं।"
+   },
+   "typeLine": {
+    "en": "Spontaneous, versatile and fun-seeking, allergic to boredom.",
+    "zh": "随性、多才多艺、爱找乐子，最怕无聊。",
+    "hi": "सहज, बहुमुखी और मौज-मस्ती पसंद, ऊब से चिढ़।"
+   }
+  },
+  "b": {
+   "name": "James",
+   "gender": "M",
+   "type": {
+    "en": "The Individualist",
+    "zh": "个人主义者",
+    "hi": "व्यक्तिवादी"
+   },
+   "adv": {
+    "en": "The Adventurer",
+    "zh": "冒险型",
+    "hi": "साहसी"
+   },
+   "advLine": {
+    "en": "Keen, inventive and rarely short of ideas.",
+    "zh": "热情、有创意，点子很少用完。",
+    "hi": "उत्सुक, आविष्कारशील और विचारों की कमी नहीं।"
+   },
+   "typeLine": {
+    "en": "Sensitive, expressive and self-aware, sometimes moody.",
+    "zh": "敏感、善于表达、有自知之明，偶尔情绪化。",
+    "hi": "संवेदनशील, अभिव्यक्त करने वाला और आत्म-जागरूक, कभी-कभी मूडी।"
+   }
+  },
+  "couple": 0.1,
+  "bedroom": 1,
+  "text": "These two frolic around one another like a couple of fornicating dolphins who have nothing but time, clean ocean water, plenty of salmon to eat and a complete lack of either killer whales or large sharks in their midst. Congratulations all round, really."
+ },
+ {
+  "id": "spasm-couple-grace-leo",
+  "kind": "couple",
+  "a": {
+   "name": "Grace",
+   "gender": "F",
+   "type": {
+    "en": "The Loyalist",
+    "zh": "忠诚者",
+    "hi": "वफ़ादार"
+   },
+   "adv": {
+    "en": "The Homebody",
+    "zh": "宅家型",
+    "hi": "घरेलू"
+   },
+   "advLine": {
+    "en": "Prefers a cup of tea and an early night.",
+    "zh": "更喜欢一杯茶和早点睡觉。",
+    "hi": "एक कप चाय और जल्दी सोना पसंद।"
+   },
+   "typeLine": {
+    "en": "Committed, responsible and security-minded, quick to spot trouble.",
+    "zh": "忠诚、负责、重视安全感，善于发现麻烦。",
+    "hi": "प्रतिबद्ध, ज़िम्मेदार और सुरक्षा का ध्यान रखने वाला, मुसीबत जल्दी भाँप लेता है।"
+   }
+  },
+  "b": {
+   "name": "Leo",
+   "gender": "M",
+   "type": {
+    "en": "The Challenger",
+    "zh": "挑战者",
+    "hi": "चुनौती देने वाला"
+   },
+   "adv": {
+    "en": "The Explorer",
+    "zh": "探险家",
+    "hi": "खोजकर्ता"
+   },
+   "advLine": {
+    "en": "Has a Play Cupboard, and is not afraid to use it.",
+    "zh": "有一个\"玩具柜\"，而且敢用。",
+    "hi": "एक \"प्ले कपबोर्ड\" है, और इस्तेमाल करने से डरता नहीं।"
+   },
+   "typeLine": {
+    "en": "Self-confident, decisive and protective, does not back down.",
+    "zh": "自信、果断、有保护欲，从不退让。",
+    "hi": "आत्मविश्वासी, निर्णायक और रक्षक, पीछे नहीं हटता।"
+   }
+  },
+  "couple": 1,
+  "bedroom": 0.2,
+  "text": "I wonder if they have a date on the calendar set aside for intimate relations or they just strike when the iron is lukewarm? Either way, the juices aren’t going to be flowing much. Once in a blue moon just about does it for this happy/unhappy duo."
+ },
+ {
+  "id": "spasm-couple-kate-brad",
+  "kind": "couple",
+  "a": {
+   "name": "Kate",
+   "gender": "F",
+   "type": {
+    "en": "The Enthusiast",
+    "zh": "享乐者",
+    "hi": "उत्साही"
+   },
+   "adv": {
+    "en": "The Adventurer",
+    "zh": "冒险型",
+    "hi": "साहसी"
+   },
+   "advLine": {
+    "en": "Keen, inventive and rarely short of ideas.",
+    "zh": "热情、有创意，点子很少用完。",
+    "hi": "उत्सुक, आविष्कारशील और विचारों की कमी नहीं।"
+   },
+   "typeLine": {
+    "en": "Spontaneous, versatile and fun-seeking, allergic to boredom.",
+    "zh": "随性、多才多艺、爱找乐子，最怕无聊。",
+    "hi": "सहज, बहुमुखी और मौज-मस्ती पसंद, ऊब से चिढ़।"
+   }
+  },
+  "b": {
+   "name": "Brad",
+   "gender": "M",
+   "type": {
+    "en": "The Individualist",
+    "zh": "个人主义者",
+    "hi": "व्यक्तिवादी"
+   },
+   "adv": {
+    "en": "The Adventurer",
+    "zh": "冒险型",
+    "hi": "साहसी"
+   },
+   "advLine": {
+    "en": "Keen, inventive and rarely short of ideas.",
+    "zh": "热情、有创意，点子很少用完。",
+    "hi": "उत्सुक, आविष्कारशील और विचारों की कमी नहीं।"
+   },
+   "typeLine": {
+    "en": "Sensitive, expressive and self-aware, sometimes moody.",
+    "zh": "敏感、善于表达、有自知之明，偶尔情绪化。",
+    "hi": "संवेदनशील, अभिव्यक्त करने वाला और आत्म-जागरूक, कभी-कभी मूडी।"
+   }
+  },
+  "couple": 0.1,
+  "bedroom": 1,
+  "text": "Do they ever partake in group activities….anyone? It’s not beyond them, that’s for sure. Sex is fun, and these two epitomise this idea within one another quite beautifully. Excellent!"
+ },
+ {
+  "id": "spasm-couple-megan-josh",
+  "kind": "couple",
+  "a": {
+   "name": "Megan",
+   "gender": "F",
+   "type": {
+    "en": "The Loyalist",
+    "zh": "忠诚者",
+    "hi": "वफ़ादार"
+   },
+   "adv": {
+    "en": "The Homebody",
+    "zh": "宅家型",
+    "hi": "घरेलू"
+   },
+   "advLine": {
+    "en": "Prefers a cup of tea and an early night.",
+    "zh": "更喜欢一杯茶和早点睡觉。",
+    "hi": "एक कप चाय और जल्दी सोना पसंद।"
+   },
+   "typeLine": {
+    "en": "Committed, responsible and security-minded, quick to spot trouble.",
+    "zh": "忠诚、负责、重视安全感，善于发现麻烦。",
+    "hi": "प्रतिबद्ध, ज़िम्मेदार और सुरक्षा का ध्यान रखने वाला, मुसीबत जल्दी भाँप लेता है।"
+   }
+  },
+  "b": {
+   "name": "Josh",
+   "gender": "M",
+   "type": {
+    "en": "The Individualist",
+    "zh": "个人主义者",
+    "hi": "व्यक्तिवादी"
+   },
+   "adv": {
+    "en": "The Homebody",
+    "zh": "宅家型",
+    "hi": "घरेलू"
+   },
+   "advLine": {
+    "en": "Prefers a cup of tea and an early night.",
+    "zh": "更喜欢一杯茶和早点睡觉。",
+    "hi": "एक कप चाय और जल्दी सोना पसंद।"
+   },
+   "typeLine": {
+    "en": "Sensitive, expressive and self-aware, sometimes moody.",
+    "zh": "敏感、善于表达、有自知之明，偶尔情绪化。",
+    "hi": "संवेदनशील, अभिव्यक्त करने वाला और आत्म-जागरूक, कभी-कभी मूडी।"
+   }
+  },
+  "couple": 1,
+  "bedroom": 1,
+  "text": "One imagines these two making love like a couple of enamoured sloths. What the outside world deems of the frequency and intensity of their liaisons is no one’s business but theirs. It’s the connection here. And it’s just lovely."
+ },
+ {
+  "id": "spasm-couple-mia-ryan",
+  "kind": "couple",
+  "a": {
+   "name": "Mia",
+   "gender": "F",
+   "type": {
+    "en": "The Individualist",
+    "zh": "个人主义者",
+    "hi": "व्यक्तिवादी"
+   },
+   "adv": {
+    "en": "The Explorer",
+    "zh": "探险家",
+    "hi": "खोजकर्ता"
+   },
+   "advLine": {
+    "en": "Has a Play Cupboard, and is not afraid to use it.",
+    "zh": "有一个\"玩具柜\"，而且敢用。",
+    "hi": "एक \"प्ले कपबोर्ड\" है, और इस्तेमाल करने से डरता नहीं।"
+   },
+   "typeLine": {
+    "en": "Sensitive, expressive and self-aware, sometimes moody.",
+    "zh": "敏感、善于表达、有自知之明，偶尔情绪化。",
+    "hi": "संवेदनशील, अभिव्यक्त करने वाला और आत्म-जागरूक, कभी-कभी मूडी।"
+   }
+  },
+  "b": {
+   "name": "Ryan",
+   "gender": "M",
+   "type": {
+    "en": "The Loyalist",
+    "zh": "忠诚者",
+    "hi": "वफ़ादार"
+   },
+   "adv": {
+    "en": "The Steady",
+    "zh": "稳定型",
+    "hi": "स्थिर"
+   },
+   "advLine": {
+    "en": "Affectionate, reliable, and in no particular hurry.",
+    "zh": "深情、可靠，而且一点也不着急。",
+    "hi": "प्यार भरा, भरोसेमंद, और कोई जल्दी नहीं।"
+   },
+   "typeLine": {
+    "en": "Committed, responsible and security-minded, quick to spot trouble.",
+    "zh": "忠诚、负责、重视安全感，善于发现麻烦。",
+    "hi": "प्रतिबद्ध, ज़िम्मेदार और सुरक्षा का ध्यान रखने वाला, मुसीबत जल्दी भाँप लेता है।"
+   }
+  },
+  "couple": 1,
+  "bedroom": 0.4,
+  "text": "Oh dear, what have we got here? Is it a kissing mismatch? Is it an oral pleasure disdain? Does someone like their bottom being tickled with a feather while the other person is allergic to both birds and bottoms? Something ain’t connecting right, so, suggestions?"
+ },
+ {
+  "id": "spasm-couple-ruby-oliver",
+  "kind": "couple",
+  "a": {
+   "name": "Ruby",
+   "gender": "F",
+   "type": {
+    "en": "The Challenger",
+    "zh": "挑战者",
+    "hi": "चुनौती देने वाला"
+   },
+   "adv": {
+    "en": "The Steady",
+    "zh": "稳定型",
+    "hi": "स्थिर"
+   },
+   "advLine": {
+    "en": "Affectionate, reliable, and in no particular hurry.",
+    "zh": "深情、可靠，而且一点也不着急。",
+    "hi": "प्यार भरा, भरोसेमंद, और कोई जल्दी नहीं।"
+   },
+   "typeLine": {
+    "en": "Self-confident, decisive and protective, does not back down.",
+    "zh": "自信、果断、有保护欲，从不退让。",
+    "hi": "आत्मविश्वासी, निर्णायक और रक्षक, पीछे नहीं हटता।"
+   }
+  },
+  "b": {
+   "name": "Oliver",
+   "gender": "M",
+   "type": {
+    "en": "The Reformer",
+    "zh": "完美主义者",
+    "hi": "सुधारक"
+   },
+   "adv": {
+    "en": "The Steady",
+    "zh": "稳定型",
+    "hi": "स्थिर"
+   },
+   "advLine": {
+    "en": "Affectionate, reliable, and in no particular hurry.",
+    "zh": "深情、可靠，而且一点也不着急。",
+    "hi": "प्यार भरा, भरोसेमंद, और कोई जल्दी नहीं।"
+   },
+   "typeLine": {
+    "en": "Principled, purposeful and self-controlled, with a strong sense of right and wrong.",
+    "zh": "有原则、有目标、自律，是非观念很强。",
+    "hi": "सिद्धांतवादी, उद्देश्यपूर्ण और संयमी, सही-गलत की गहरी समझ।"
+   }
+  },
+  "couple": 0.2,
+  "bedroom": 1,
+  "text": "Splendid. One imagines these two as a couple of big polar bears, hold up in a warm winter cave with nothing to do but cuddle and cavort, and then sleep, maybe hop out and catch a camper to eat before scurrying back to the den to do it all again. Nice one."
+ },
+ {
+  "id": "spasm-couple-zoe-liam",
+  "kind": "couple",
+  "a": {
+   "name": "Zoe",
+   "gender": "F",
+   "type": {
+    "en": "The Investigator",
+    "zh": "探索者",
+    "hi": "खोजी"
+   },
+   "adv": {
+    "en": "The Curious",
+    "zh": "好奇型",
+    "hi": "जिज्ञासु"
+   },
+   "advLine": {
+    "en": "Open to suggestions, within reason.",
+    "zh": "愿意尝试新建议，但有分寸。",
+    "hi": "सुझावों के लिए खुला, एक हद तक।"
+   },
+   "typeLine": {
+    "en": "Curious, private and inventive, more at home with ideas than small talk.",
+    "zh": "好奇、注重隐私、富有创意，比起闲聊更喜欢想法。",
+    "hi": "जिज्ञासु, निजी और आविष्कारशील, गपशप से ज़्यादा विचारों में सहज।"
+   }
+  },
+  "b": {
+   "name": "Liam",
+   "gender": "M",
+   "type": {
+    "en": "The Helper",
+    "zh": "助人者",
+    "hi": "सहायक"
+   },
+   "adv": {
+    "en": "The Curious",
+    "zh": "好奇型",
+    "hi": "जिज्ञासु"
+   },
+   "advLine": {
+    "en": "Open to suggestions, within reason.",
+    "zh": "愿意尝试新建议，但有分寸。",
+    "hi": "सुझावों के लिए खुला, एक हद तक।"
+   },
+   "typeLine": {
+    "en": "Warm, generous and people-pleasing, happiest when needed.",
+    "zh": "热情、慷慨、乐于讨好别人，被需要时最开心。",
+    "hi": "गर्मजोशी भरा, उदार और सबको खुश रखने वाला, ज़रूरत पड़ने पर सबसे खुश।"
+   }
+  },
+  "couple": 0.1,
+  "bedroom": 1,
+  "text": "Ever seen footage of otters playing friskily with each other in the water? It’s bloody funny and damn cute, and that’s not far from what we have here ladies and gentlemen, and others. Fun it its purest, sexiest form is a nice way to spend the day and these two do it very well."
+ },
+ {
+  "id": "spasm-play-cupboard",
+  "kind": "cupboard",
+  "explorer": [
+   "Amy",
+   "Lily",
+   "Cherry",
+   "Bianca",
+   "Carmen",
+   "Anna",
+   "Leo",
+   "Aaron",
+   "Austin",
+   "Christopher",
+   "Calvin",
+   "Carlos"
+  ],
+  "homebody": [
+   "Grace",
+   "Abigail",
+   "Belinda",
+   "Betty",
+   "April",
+   "Agnes",
+   "Bob",
+   "Barry",
+   "Bruce",
+   "Bill",
+   "Benjamin",
+   "Brett"
+  ],
+  "labels": {
+   "explorer": {
+    "en": "The Explorer",
+    "zh": "探险家",
+    "hi": "खोजकर्ता"
+   },
+   "homebody": {
+    "en": "The Homebody",
+    "zh": "宅家型",
+    "hi": "घरेलू"
+   },
+   "explorerLine": {
+    "en": "Has a Play Cupboard, and is not afraid to use it.",
+    "zh": "有一个\"玩具柜\"，而且敢用。",
+    "hi": "एक \"प्ले कपबोर्ड\" है, और इस्तेमाल करने से डरता नहीं।"
+   },
+   "homebodyLine": {
+    "en": "Prefers a cup of tea and an early night.",
+    "zh": "更喜欢一杯茶和早点睡觉。",
+    "hi": "एक कप चाय और जल्दी सोना पसंद।"
+   }
+  }
+ },
+ {
+  "id": "spasm-play-cupboard-2",
+  "kind": "cupboard",
+  "explorer": [
+   "Daisy",
+   "Gemma",
+   "Heidi",
+   "Imogen",
+   "Ivy",
+   "Felicity",
+   "Danny",
+   "Dominic",
+   "Hugo",
+   "Julian",
+   "Dexter",
+   "Enzo"
+  ],
+  "homebody": [
+   "Eleanor",
+   "Helen",
+   "Janet",
+   "Megan",
+   "Mabel",
+   "Matilda",
+   "Dean",
+   "Doug",
+   "Graham",
+   "Isaac",
+   "Jacob",
+   "Josh"
+  ],
+  "labels": {
+   "explorer": {
+    "en": "The Explorer",
+    "zh": "探险家",
+    "hi": "खोजकर्ता"
+   },
+   "homebody": {
+    "en": "The Homebody",
+    "zh": "宅家型",
+    "hi": "घरेलू"
+   },
+   "explorerLine": {
+    "en": "Has a Play Cupboard, and is not afraid to use it.",
+    "zh": "有一个\"玩具柜\"，而且敢用。",
+    "hi": "एक \"प्ले कपबोर्ड\" है, और इस्तेमाल करने से डरता नहीं।"
+   },
+   "homebodyLine": {
+    "en": "Prefers a cup of tea and an early night.",
+    "zh": "更喜欢一杯茶和早点睡觉。",
+    "hi": "एक कप चाय और जल्दी सोना पसंद।"
+   }
+  }
+ },
+ {
+  "id": "spasm-play-cupboard-3",
+  "kind": "cupboard",
+  "explorer": [
+   "Erica",
+   "Esther",
+   "Gwen",
+   "Iris",
+   "Isla",
+   "Ivy",
+   "Dexter",
+   "Hudson",
+   "Kent",
+   "Laurence",
+   "Gina",
+   "Daphne"
+  ],
+  "homebody": [
+   "India",
+   "Isabel",
+   "Joy",
+   "Margaret",
+   "Judith",
+   "Mavis",
+   "Dennis",
+   "Gabriel",
+   "Glenn",
+   "Jackson",
+   "Lincoln",
+   "Grant"
+  ],
+  "labels": {
+   "explorer": {
+    "en": "The Explorer",
+    "zh": "探险家",
+    "hi": "खोजकर्ता"
+   },
+   "homebody": {
+    "en": "The Homebody",
+    "zh": "宅家型",
+    "hi": "घरेलू"
+   },
+   "explorerLine": {
+    "en": "Has a Play Cupboard, and is not afraid to use it.",
+    "zh": "有一个\"玩具柜\"，而且敢用。",
+    "hi": "एक \"प्ले कपबोर्ड\" है, और इस्तेमाल करने से डरता नहीं।"
+   },
+   "homebodyLine": {
+    "en": "Prefers a cup of tea and an early night.",
+    "zh": "更喜欢一杯茶和早点睡觉。",
+    "hi": "एक कप चाय और जल्दी सोना पसंद।"
+   }
+  }
+ },
+ {
+  "id": "spasm-english-name-zh",
+  "kind": "picker",
+  "only": "zh",
+  "people": [
+   {
+    "name": "Grace",
+    "gender": "F",
+    "type": {
+     "en": "The Loyalist",
+     "zh": "忠诚者",
+     "hi": "वफ़ादार"
+    },
+    "adv": {
+     "en": "The Homebody",
+     "zh": "宅家型",
+     "hi": "घरेलू"
+    },
+    "advLine": {
+     "en": "Prefers a cup of tea and an early night.",
+     "zh": "更喜欢一杯茶和早点睡觉。",
+     "hi": "एक कप चाय और जल्दी सोना पसंद।"
+    },
+    "typeLine": {
+     "en": "Committed, responsible and security-minded, quick to spot trouble.",
+     "zh": "忠诚、负责、重视安全感，善于发现麻烦。",
+     "hi": "प्रतिबद्ध, ज़िम्मेदार और सुरक्षा का ध्यान रखने वाला, मुसीबत जल्दी भाँप लेता है।"
+    },
+    "desc": "Born as a 40 year old and therefore measured and wise before her time, Grace has great faith in her friends because she often sees their future before they do. How do you top that?"
+   },
+   {
+    "name": "Kevin",
+    "gender": "M",
+    "type": {
+     "en": "The Loyalist",
+     "zh": "忠诚者",
+     "hi": "वफ़ादार"
+    },
+    "adv": {
+     "en": "The Curious",
+     "zh": "好奇型",
+     "hi": "जिज्ञासु"
+    },
+    "advLine": {
+     "en": "Open to suggestions, within reason.",
+     "zh": "愿意尝试新建议，但有分寸。",
+     "hi": "सुझावों के लिए खुला, एक हद तक।"
+    },
+    "typeLine": {
+     "en": "Committed, responsible and security-minded, quick to spot trouble.",
+     "zh": "忠诚、负责、重视安全感，善于发现麻烦。",
+     "hi": "प्रतिबद्ध, ज़िम्मेदार और सुरक्षा का ध्यान रखने वाला, मुसीबत जल्दी भाँप लेता है।"
+    },
+    "desc": "An enthusiastic dunce and the name of any tourist who pulls his shorts up around his armpits and tucks his socks into his sandals."
+   },
+   {
+    "name": "Coco",
+    "gender": "F",
+    "type": {
+     "en": "The Investigator",
+     "zh": "探索者",
+     "hi": "खोजी"
+    },
+    "adv": {
+     "en": "The Explorer",
+     "zh": "探险家",
+     "hi": "खोजकर्ता"
+    },
+    "advLine": {
+     "en": "Has a Play Cupboard, and is not afraid to use it.",
+     "zh": "有一个\"玩具柜\"，而且敢用。",
+     "hi": "एक \"प्ले कपबोर्ड\" है, और इस्तेमाल करने से डरता नहीं।"
+    },
+    "typeLine": {
+     "en": "Curious, private and inventive, more at home with ideas than small talk.",
+     "zh": "好奇、注重隐私、富有创意，比起闲聊更喜欢想法。",
+     "hi": "जिज्ञासु, निजी और आविष्कारशील, गपशप से ज़्यादा विचारों में सहज।"
+    },
+    "desc": "The name of a plush white fur wrap-around or scarf that is draped over the shoulders of a high class hooker and, who, in turn, is tanned, curved, drop-dead gorgeous and wearing nothing else but a seductive smile."
+   }
+  ]
+ },
+ {
+  "id": "spasm-english-name-zh-2",
+  "kind": "picker",
+  "only": "zh",
+  "people": [
+   {
+    "name": "Lily",
+    "gender": "F",
+    "type": {
+     "en": "The Enthusiast",
+     "zh": "享乐者",
+     "hi": "उत्साही"
+    },
+    "adv": {
+     "en": "The Explorer",
+     "zh": "探险家",
+     "hi": "खोजकर्ता"
+    },
+    "advLine": {
+     "en": "Has a Play Cupboard, and is not afraid to use it.",
+     "zh": "有一个\"玩具柜\"，而且敢用。",
+     "hi": "एक \"प्ले कपबोर्ड\" है, और इस्तेमाल करने से डरता नहीं।"
+    },
+    "typeLine": {
+     "en": "Spontaneous, versatile and fun-seeking, allergic to boredom.",
+     "zh": "随性、多才多艺、爱找乐子，最怕无聊。",
+     "hi": "सहज, बहुमुखी और मौज-मस्ती पसंद, ऊब से चिढ़।"
+    },
+    "desc": "A clinical psychiatrist who took up the profession in order to help explain her own fissured personality. She’s a sexual dynamo."
+   },
+   {
+    "name": "Jason",
+    "gender": "M",
+    "type": {
+     "en": "The Loyalist",
+     "zh": "忠诚者",
+     "hi": "वफ़ादार"
+    },
+    "adv": {
+     "en": "The Adventurer",
+     "zh": "冒险型",
+     "hi": "साहसी"
+    },
+    "advLine": {
+     "en": "Keen, inventive and rarely short of ideas.",
+     "zh": "热情、有创意，点子很少用完。",
+     "hi": "उत्सुक, आविष्कारशील और विचारों की कमी नहीं।"
+    },
+    "typeLine": {
+     "en": "Committed, responsible and security-minded, quick to spot trouble.",
+     "zh": "忠诚、负责、重视安全感，善于发现麻烦。",
+     "hi": "प्रतिबद्ध, ज़िम्मेदार और सुरक्षा का ध्यान रखने वाला, मुसीबत जल्दी भाँप लेता है।"
+    },
+    "desc": "Jason is one of the few creatures in the Kingdom to have two completely distinct subspecies: \nJasonicus thuggus: Before he became a son of jail, he was a violent criminal who was sucked down one of life's tougher paths, in lieu of the fact that he carries one of the truly mean and irrational tempers. \nJasonicus raucous: A highly intelligent, very active and super playful creature who doesn't have a nasty bone in his body, although all Jasons are competitive mongrels when they want to be. \nThe latter is a splendid specimen while the former needs to learn how to forgive."
+   },
+   {
+    "name": "Vivian",
+    "gender": "F",
+    "type": {
+     "en": "The Helper",
+     "zh": "助人者",
+     "hi": "सहायक"
+    },
+    "adv": {
+     "en": "The Adventurer",
+     "zh": "冒险型",
+     "hi": "साहसी"
+    },
+    "advLine": {
+     "en": "Keen, inventive and rarely short of ideas.",
+     "zh": "热情、有创意，点子很少用完。",
+     "hi": "उत्सुक, आविष्कारशील और विचारों की कमी नहीं।"
+    },
+    "typeLine": {
+     "en": "Warm, generous and people-pleasing, happiest when needed.",
+     "zh": "热情、慷慨、乐于讨好别人，被需要时最开心。",
+     "hi": "गर्मजोशी भरा, उदार और सबको खुश रखने वाला, ज़रूरत पड़ने पर सबसे खुश।"
+    },
+    "desc": "“Viv - i - an”…..rhymes with….. “On - her - own.” \nShe lives in the city and spent a long time getting over a heroin habit that has enabled her, at least, to experience the spiritual world in ways that she never knew possible. Now that she’s clean, she runs her own business that sells crystals and aromatic oils. There’s a psychic out the back on Tuesdays."
+   }
+  ]
+ },
+ {
+  "id": "spasm-english-name-zh-3",
+  "kind": "picker",
+  "only": "zh",
+  "people": [
+   {
+    "name": "Cherry",
+    "gender": "F",
+    "type": {
+     "en": "The Enthusiast",
+     "zh": "享乐者",
+     "hi": "उत्साही"
+    },
+    "adv": {
+     "en": "The Explorer",
+     "zh": "探险家",
+     "hi": "खोजकर्ता"
+    },
+    "advLine": {
+     "en": "Has a Play Cupboard, and is not afraid to use it.",
+     "zh": "有一个\"玩具柜\"，而且敢用。",
+     "hi": "एक \"प्ले कपबोर्ड\" है, और इस्तेमाल करने से डरता नहीं।"
+    },
+    "typeLine": {
+     "en": "Spontaneous, versatile and fun-seeking, allergic to boredom.",
+     "zh": "随性、多才多艺、爱找乐子，最怕无聊。",
+     "hi": "सहज, बहुमुखी और मौज-मस्ती पसंद, ऊब से चिढ़।"
+    },
+    "desc": "A well-rounded, hilarious lady who, after you arrive at her outdoor party or barbecue, will insist you put on the silly hat that she gives you."
+   },
+   {
+    "name": "Eric",
+    "gender": "M",
+    "type": {
+     "en": "The Loyalist",
+     "zh": "忠诚者",
+     "hi": "वफ़ादार"
+    },
+    "adv": {
+     "en": "The Adventurer",
+     "zh": "冒险型",
+     "hi": "साहसी"
+    },
+    "advLine": {
+     "en": "Keen, inventive and rarely short of ideas.",
+     "zh": "热情、有创意，点子很少用完。",
+     "hi": "उत्सुक, आविष्कारशील और विचारों की कमी नहीं।"
+    },
+    "typeLine": {
+     "en": "Committed, responsible and security-minded, quick to spot trouble.",
+     "zh": "忠诚、负责、重视安全感，善于发现麻烦。",
+     "hi": "प्रतिबद्ध, ज़िम्मेदार और सुरक्षा का ध्यान रखने वाला, मुसीबत जल्दी भाँप लेता है।"
+    },
+    "desc": "Eric is a light-hearted Goat and one of the Gifted Ones in that he is the luckiest being in the entire Kingdom. Outstanding effort, Eric. (Okay, okay, so some Erics are incredibly lazy and make useless husbands, not that he’s ever aware of that.)"
+   },
+   {
+    "name": "Tiffany",
+    "gender": "F",
+    "type": {
+     "en": "The Loyalist",
+     "zh": "忠诚者",
+     "hi": "वफ़ादार"
+    },
+    "adv": {
+     "en": "The Curious",
+     "zh": "好奇型",
+     "hi": "जिज्ञासु"
+    },
+    "advLine": {
+     "en": "Open to suggestions, within reason.",
+     "zh": "愿意尝试新建议，但有分寸。",
+     "hi": "सुझावों के लिए खुला, एक हद तक।"
+    },
+    "typeLine": {
+     "en": "Committed, responsible and security-minded, quick to spot trouble.",
+     "zh": "忠诚、负责、重视安全感，善于发现麻烦。",
+     "hi": "प्रतिबद्ध, ज़िम्मेदार और सुरक्षा का ध्यान रखने वाला, मुसीबत जल्दी भाँप लेता है।"
+    },
+    "desc": "Tiffany plays the bangles in any rock band and she has a big hairdo. Tell her she’s a gifted artist and she’ll be your friend forever."
+   }
+  ]
+ },
+ {
+  "id": "spasm-english-name-zh-4",
+  "kind": "picker",
+  "only": "zh",
+  "people": [
+   {
+    "name": "Amy",
+    "gender": "F",
+    "type": {
+     "en": "The Enthusiast",
+     "zh": "享乐者",
+     "hi": "उत्साही"
+    },
+    "adv": {
+     "en": "The Explorer",
+     "zh": "探险家",
+     "hi": "खोजकर्ता"
+    },
+    "advLine": {
+     "en": "Has a Play Cupboard, and is not afraid to use it.",
+     "zh": "有一个\"玩具柜\"，而且敢用。",
+     "hi": "एक \"प्ले कपबोर्ड\" है, और इस्तेमाल करने से डरता नहीं।"
+    },
+    "typeLine": {
+     "en": "Spontaneous, versatile and fun-seeking, allergic to boredom.",
+     "zh": "随性、多才多艺、爱找乐子，最怕无聊。",
+     "hi": "सहज, बहुमुखी और मौज-मस्ती पसंद, ऊब से चिढ़।"
+    },
+    "desc": "Beautiful and sensitive, Amy rides a motorbike, rolls a mean joint, does a thousand things at once and often has far too much energy for any man to catch. If only they were so lucky!"
+   },
+   {
+    "name": "Leo",
+    "gender": "M",
+    "type": {
+     "en": "The Challenger",
+     "zh": "挑战者",
+     "hi": "चुनौती देने वाला"
+    },
+    "adv": {
+     "en": "The Explorer",
+     "zh": "探险家",
+     "hi": "खोजकर्ता"
+    },
+    "advLine": {
+     "en": "Has a Play Cupboard, and is not afraid to use it.",
+     "zh": "有一个\"玩具柜\"，而且敢用。",
+     "hi": "एक \"प्ले कपबोर्ड\" है, और इस्तेमाल करने से डरता नहीं।"
+    },
+    "typeLine": {
+     "en": "Self-confident, decisive and protective, does not back down.",
+     "zh": "自信、果断、有保护欲，从不退让。",
+     "hi": "आत्मविश्वासी, निर्णायक और रक्षक, पीछे नहीं हटता।"
+    },
+    "desc": "Leo has aspired to be a porn star since he could walk. Indeed, he’s so enamoured with his own persona that he sometimes makes pornos on his own."
+   },
+   {
+    "name": "Jack",
+    "gender": "M",
+    "type": {
+     "en": "The Challenger",
+     "zh": "挑战者",
+     "hi": "चुनौती देने वाला"
+    },
+    "adv": {
+     "en": "The Steady",
+     "zh": "稳定型",
+     "hi": "स्थिर"
+    },
+    "advLine": {
+     "en": "Affectionate, reliable, and in no particular hurry.",
+     "zh": "深情、可靠，而且一点也不着急。",
+     "hi": "प्यार भरा, भरोसेमंद, और कोई जल्दी नहीं।"
+    },
+    "typeLine": {
+     "en": "Self-confident, decisive and protective, does not back down.",
+     "zh": "自信、果断、有保护欲，从不退让。",
+     "hi": "आत्मविश्वासी, निर्णायक और रक्षक, पीछे नहीं हटता।"
+    },
+    "desc": "As one of life’s great experiences, Jack is the name given to the phenomenon of a parcel arriving unexpectedly in the mail from a good friend. Outstanding. (Note: Jack is another Child Nightmare.)"
+   }
+  ]
+ },
+ {
+  "id": "spasm-baby-name-hi",
+  "kind": "picker",
+  "only": "hi",
+  "people": [
+   {
+    "name": "Meera",
+    "gender": "F",
+    "type": {
+     "en": "The Investigator",
+     "zh": "探索者",
+     "hi": "खोजी"
+    },
+    "adv": {
+     "en": "The Steady",
+     "zh": "稳定型",
+     "hi": "स्थिर"
+    },
+    "advLine": {
+     "en": "Affectionate, reliable, and in no particular hurry.",
+     "zh": "深情、可靠，而且一点也不着急。",
+     "hi": "प्यार भरा, भरोसेमंद, और कोई जल्दी नहीं।"
+    },
+    "typeLine": {
+     "en": "Curious, private and inventive, more at home with ideas than small talk.",
+     "zh": "好奇、注重隐私、富有创意，比起闲聊更喜欢想法。",
+     "hi": "जिज्ञासु, निजी और आविष्कारशील, गपशप से ज़्यादा विचारों में सहज।"
+    },
+    "desc": "More fastidious than she lets on, Meera probably likes to imagine she comes across as super-chilled but she’s not really. She often agrees to things that she quickly regrets and we hope this ceases one day, then again, ain’t nothing wrong with a good old fashion challenge. Is this why she appears to be restless? We don’t know…"
+   },
+   {
+    "name": "Rohan",
+    "gender": "M",
+    "type": {
+     "en": "The Individualist",
+     "zh": "个人主义者",
+     "hi": "व्यक्तिवादी"
+    },
+    "adv": {
+     "en": "The Homebody",
+     "zh": "宅家型",
+     "hi": "घरेलू"
+    },
+    "advLine": {
+     "en": "Prefers a cup of tea and an early night.",
+     "zh": "更喜欢一杯茶和早点睡觉。",
+     "hi": "एक कप चाय और जल्दी सोना पसंद।"
+    },
+    "typeLine": {
+     "en": "Sensitive, expressive and self-aware, sometimes moody.",
+     "zh": "敏感、善于表达、有自知之明，偶尔情绪化。",
+     "hi": "संवेदनशील, अभिव्यक्त करने वाला और आत्म-जागरूक, कभी-कभी मूडी।"
+    },
+    "desc": "Patient and contained, Rohan is the sort of bloke who makes an excellent professional photographer. Peer group pressure does not exist."
+   },
+   {
+    "name": "Maya",
+    "gender": "F",
+    "type": {
+     "en": "The Reformer",
+     "zh": "完美主义者",
+     "hi": "सुधारक"
+    },
+    "adv": {
+     "en": "The Homebody",
+     "zh": "宅家型",
+     "hi": "घरेलू"
+    },
+    "advLine": {
+     "en": "Prefers a cup of tea and an early night.",
+     "zh": "更喜欢一杯茶和早点睡觉。",
+     "hi": "एक कप चाय और जल्दी सोना पसंद।"
+    },
+    "typeLine": {
+     "en": "Principled, purposeful and self-controlled, with a strong sense of right and wrong.",
+     "zh": "有原则、有目标、自律，是非观念很强。",
+     "hi": "सिद्धांतवादी, उद्देश्यपूर्ण और संयमी, सही-गलत की गहरी समझ।"
+    },
+    "desc": "Maya was re-incarnated from a Central American Goddess who lived 1500 years ago in what is known today as Costa Rica. She has perfect olive skin, luscious black hair, a devilish smile in her dark eyes and she holds a PhD in quantum chemistry, which has everything to do with how she was re-incarnated in the first place."
+   }
+  ]
+ },
+ {
+  "id": "spasm-baby-name-hi-2",
+  "kind": "picker",
+  "only": "hi",
+  "people": [
+   {
+    "name": "Asha",
+    "gender": "F",
+    "type": {
+     "en": "The Challenger",
+     "zh": "挑战者",
+     "hi": "चुनौती देने वाला"
+    },
+    "adv": {
+     "en": "The Steady",
+     "zh": "稳定型",
+     "hi": "स्थिर"
+    },
+    "advLine": {
+     "en": "Affectionate, reliable, and in no particular hurry.",
+     "zh": "深情、可靠，而且一点也不着急。",
+     "hi": "प्यार भरा, भरोसेमंद, और कोई जल्दी नहीं।"
+    },
+    "typeLine": {
+     "en": "Self-confident, decisive and protective, does not back down.",
+     "zh": "自信、果断、有保护欲，从不退让。",
+     "hi": "आत्मविश्वासी, निर्णायक और रक्षक, पीछे नहीं हटता।"
+    },
+    "desc": "Ever seen the white stallion with the beautiful white wings, who jumps over you at the start of the old Trident movies before flying away? We believe his name is Pegasus, and this, we think, is also Asha. Her name is completely open (and loving) and to this end the world is quite literally her oyster. She’s a mecca for friends and strangers alike, and like a few gifted others out there in the Kingdom, things just seem to happen when she’s around. Amen."
+   },
+   {
+    "name": "Dev",
+    "gender": "M",
+    "type": {
+     "en": "The Enthusiast",
+     "zh": "享乐者",
+     "hi": "उत्साही"
+    },
+    "adv": {
+     "en": "The Curious",
+     "zh": "好奇型",
+     "hi": "जिज्ञासु"
+    },
+    "advLine": {
+     "en": "Open to suggestions, within reason.",
+     "zh": "愿意尝试新建议，但有分寸。",
+     "hi": "सुझावों के लिए खुला, एक हद तक।"
+    },
+    "typeLine": {
+     "en": "Spontaneous, versatile and fun-seeking, allergic to boredom.",
+     "zh": "随性、多才多艺、爱找乐子，最怕无聊。",
+     "hi": "सहज, बहुमुखी और मौज-मस्ती पसंद, ऊब से चिढ़।"
+    },
+    "desc": "Dev is a cracker. As a busy optimist with a big smile he’s anything but lazy. He’s a great dancer, sports a large group of friends, arrives into romance easily and he treats his ladies and lovers well. Colourful shirts are his trademark."
+   },
+   {
+    "name": "Tara",
+    "gender": "F",
+    "type": {
+     "en": "The Individualist",
+     "zh": "个人主义者",
+     "hi": "व्यक्तिवादी"
+    },
+    "adv": {
+     "en": "The Explorer",
+     "zh": "探险家",
+     "hi": "खोजकर्ता"
+    },
+    "advLine": {
+     "en": "Has a Play Cupboard, and is not afraid to use it.",
+     "zh": "有一个\"玩具柜\"，而且敢用。",
+     "hi": "एक \"प्ले कपबोर्ड\" है, और इस्तेमाल करने से डरता नहीं।"
+    },
+    "typeLine": {
+     "en": "Sensitive, expressive and self-aware, sometimes moody.",
+     "zh": "敏感、善于表达、有自知之明，偶尔情绪化。",
+     "hi": "संवेदनशील, अभिव्यक्त करने वाला और आत्म-जागरूक, कभी-कभी मूडी।"
+    },
+    "desc": "Tara inhabits a body from the Gods and lives in the ancient city of Atlantis. She wears a thin white gown that is partially see-through and everyone wants to hang out with her – be they man or woman."
+   }
+  ]
+ },
+ {
+  "id": "spasm-baby-name-hi-3",
+  "kind": "picker",
+  "only": "hi",
+  "people": [
+   {
+    "name": "Anika",
+    "gender": "F",
+    "type": {
+     "en": "The Loyalist",
+     "zh": "忠诚者",
+     "hi": "वफ़ादार"
+    },
+    "adv": {
+     "en": "The Adventurer",
+     "zh": "冒险型",
+     "hi": "साहसी"
+    },
+    "advLine": {
+     "en": "Keen, inventive and rarely short of ideas.",
+     "zh": "热情、有创意，点子很少用完。",
+     "hi": "उत्सुक, आविष्कारशील और विचारों की कमी नहीं।"
+    },
+    "typeLine": {
+     "en": "Committed, responsible and security-minded, quick to spot trouble.",
+     "zh": "忠诚、负责、重视安全感，善于发现麻烦。",
+     "hi": "प्रतिबद्ध, ज़िम्मेदार और सुरक्षा का ध्यान रखने वाला, मुसीबत जल्दी भाँप लेता है।"
+    },
+    "desc": "The black sheep of any family whose foul moods are worse and more tempestuous than most. Boys are crazy about her but are never sure how to approach her."
+   },
+   {
+    "name": "Nikhil",
+    "gender": "M",
+    "type": {
+     "en": "The Challenger",
+     "zh": "挑战者",
+     "hi": "चुनौती देने वाला"
+    },
+    "adv": {
+     "en": "The Adventurer",
+     "zh": "冒险型",
+     "hi": "साहसी"
+    },
+    "advLine": {
+     "en": "Keen, inventive and rarely short of ideas.",
+     "zh": "热情、有创意，点子很少用完。",
+     "hi": "उत्सुक, आविष्कारशील और विचारों की कमी नहीं।"
+    },
+    "typeLine": {
+     "en": "Self-confident, decisive and protective, does not back down.",
+     "zh": "自信、果断、有保护欲，从不退让。",
+     "hi": "आत्मविश्वासी, निर्णायक और रक्षक, पीछे नहीं हटता।"
+    },
+    "desc": "Like a demanding gymnastics coach, Nikhil carries almost unrealistic expectations but you have to give him points for persistence."
+   },
+   {
+    "name": "Kiran",
+    "gender": "F",
+    "type": {
+     "en": "The Loyalist",
+     "zh": "忠诚者",
+     "hi": "वफ़ादार"
+    },
+    "adv": {
+     "en": "The Curious",
+     "zh": "好奇型",
+     "hi": "जिज्ञासु"
+    },
+    "advLine": {
+     "en": "Open to suggestions, within reason.",
+     "zh": "愿意尝试新建议，但有分寸。",
+     "hi": "सुझावों के लिए खुला, एक हद तक।"
+    },
+    "typeLine": {
+     "en": "Committed, responsible and security-minded, quick to spot trouble.",
+     "zh": "忠诚、负责、重视安全感，善于发现麻烦。",
+     "hi": "प्रतिबद्ध, ज़िम्मेदार और सुरक्षा का ध्यान रखने वाला, मुसीबत जल्दी भाँप लेता है।"
+    },
+    "desc": "Man, look out! If she ever performed as the official starter for the 100m sprint at the Olympic Games, she wouldn't fire the gun into the air, no sir! At the sound of the pistol the runner in the field whom she most detested will be shot in the leg. (Proof that she treats the whole thing as a game.)"
+   }
+  ]
+ },
+ {
+  "id": "spasm-baby-name-hi-4",
+  "kind": "picker",
+  "only": "hi",
+  "people": [
+   {
+    "name": "Sita",
+    "gender": "F",
+    "type": {
+     "en": "The Enthusiast",
+     "zh": "享乐者",
+     "hi": "उत्साही"
+    },
+    "adv": {
+     "en": "The Adventurer",
+     "zh": "冒险型",
+     "hi": "साहसी"
+    },
+    "advLine": {
+     "en": "Keen, inventive and rarely short of ideas.",
+     "zh": "热情、有创意，点子很少用完。",
+     "hi": "उत्सुक, आविष्कारशील और विचारों की कमी नहीं।"
+    },
+    "typeLine": {
+     "en": "Spontaneous, versatile and fun-seeking, allergic to boredom.",
+     "zh": "随性、多才多艺、爱找乐子，最怕无聊。",
+     "hi": "सहज, बहुमुखी और मौज-मस्ती पसंद, ऊब से चिढ़।"
+    },
+    "desc": "Sita looks at you and sees everything. If she smiles while she does that you're liable to feel a lovely little tingle in your belly. It has nothing to do with romance, although she's not usually lacking in that department."
+   },
+   {
+    "name": "Ravi",
+    "gender": "M",
+    "type": {
+     "en": "The Enthusiast",
+     "zh": "享乐者",
+     "hi": "उत्साही"
+    },
+    "adv": {
+     "en": "The Adventurer",
+     "zh": "冒险型",
+     "hi": "साहसी"
+    },
+    "advLine": {
+     "en": "Keen, inventive and rarely short of ideas.",
+     "zh": "热情、有创意，点子很少用完。",
+     "hi": "उत्सुक, आविष्कारशील और विचारों की कमी नहीं।"
+    },
+    "typeLine": {
+     "en": "Spontaneous, versatile and fun-seeking, allergic to boredom.",
+     "zh": "随性、多才多艺、爱找乐子，最怕无聊。",
+     "hi": "सहज, बहुमुखी और मौज-मस्ती पसंद, ऊब से चिढ़।"
+    },
+    "desc": "The Magician. He has beautiful white teeth, he smiles 95% of the time and he constantly thrills thousands of people with the dance parties that he puts on."
+   },
+   {
+    "name": "Raj",
+    "gender": "M",
+    "type": {
+     "en": "The Helper",
+     "zh": "助人者",
+     "hi": "सहायक"
+    },
+    "adv": {
+     "en": "The Curious",
+     "zh": "好奇型",
+     "hi": "जिज्ञासु"
+    },
+    "advLine": {
+     "en": "Open to suggestions, within reason.",
+     "zh": "愿意尝试新建议，但有分寸。",
+     "hi": "सुझावों के लिए खुला, एक हद तक।"
+    },
+    "typeLine": {
+     "en": "Warm, generous and people-pleasing, happiest when needed.",
+     "zh": "热情、慷慨、乐于讨好别人，被需要时最开心。",
+     "hi": "गर्मजोशी भरा, उदार और सबको खुश रखने वाला, ज़रूरत पड़ने पर सबसे खुश।"
+    },
+    "desc": "Raj is many things, and the boy sports an ego, but he is definitely loved, although usually by men more so than women. His parents probably hail from the subcontinent but it matters not. Many women rate him as a 'player' at all the nightclubs around town but he'll settle down in the end. Rarely poverty stricken."
+   }
+  ]
+ }
+]

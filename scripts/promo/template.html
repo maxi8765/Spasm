@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: Comfortaa; font-weight: 400; src: url(/fonts/comfortaa-latin-400-normal.woff2) format('woff2'); }
+@font-face { font-family: Comfortaa; font-weight: 700; src: url(/fonts/comfortaa-latin-700-normal.woff2) format('woff2'); }
+@font-face { font-family: Deva; font-weight: 400; src: url(/promo-fonts/deva-400.woff2) format('woff2'); }
+@font-face { font-family: Deva; font-weight: 700; src: url(/promo-fonts/deva-700.woff2) format('woff2'); }
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; }
+body { background: #1d1c28; color: #ecebf5; font-family: Comfortaa, 'Deva', 'Noto Sans CJK SC', sans-serif; }
+body.zh { font-family: Comfortaa, 'Noto Sans CJK SC', sans-serif; }
+body.hi { font-family: Comfortaa, Deva, sans-serif; }
+#bg { position: absolute; inset: 0; background:
+  radial-gradient(circle at 50% 34%, rgba(150, 40, 110, .55) 0, rgba(110, 30, 90, .32) 18%, rgba(70, 25, 70, .18) 34%, rgba(29, 28, 40, 0) 58%),
+  repeating-radial-gradient(circle at 50% 34%, rgba(255,255,255,.018) 0 2px, rgba(0,0,0,0) 2px 110px),
+  linear-gradient(#2a2234, #1d1c28 70%); }
+#s { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 0 90px; text-align: center; }
+.logo { width: 380px; margin-bottom: 50px; }
+.logo.small { width: 300px; margin-bottom: 40px; }
+.kicker { font-size: 46px; color: #c9c6dc; line-height: 1.35; margin-bottom: 26px; }
+.big { font-size: 150px; font-weight: 700; line-height: 1.1; color: #fff; }
+.big.mid { font-size: 112px; }
+.sub { font-size: 44px; color: #c9c6dc; margin-top: 30px; line-height: 1.4; }
+.chips { display: flex; gap: 18px; justify-content: center; flex-wrap: wrap; margin: 26px 0 40px; }
+.chip { font-size: 36px; padding: 10px 24px; border-radius: 14px; background: #ef4f9a; color: #fff; }
+.chip.blue { background: #5b5cf0; } .chip.purple { background: #9b4ff0; }
+.chipcol { display: flex; flex-direction: column; gap: 14px; align-items: center; margin: 10px 0 40px; }
+.quote { font-size: 50px; line-height: 1.5; text-align: left; color: #f1f0f8; white-space: pre-line; }
+.quote .en { display: block; margin-top: 26px; font-size: .62em; color: #a9a6c0; line-height: 1.45; }
+.pct { font-size: 190px; font-weight: 700; line-height: 1; }
+.pct.pink { color: #ef4f9a; } .pct.violet { color: #9b5cf0; }
+.pctl { font-size: 44px; color: #c9c6dc; margin: 8px 0 60px; }
+.names { font-size: 56px; line-height: 1.55; color: #fff; margin-top: 30px; }
+.title { font-size: 84px; font-weight: 700; color: #fff; margin-bottom: 50px; line-height: 1.25; }
+.steps { text-align: left; width: 100%; display: flex; flex-direction: column; gap: 34px; }
+.step { display: flex; gap: 28px; align-items: flex-start; font-size: 48px; line-height: 1.4; }
+.step b { flex: none; width: 76px; height: 76px; border-radius: 50%; background: #ef4f9a; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 40px; }
+.step:nth-child(2) b { background: #c04fe0; } .step:nth-child(3) b { background: #9b4ff0; } .step:nth-child(4) b { background: #6d5cf0; } .step:nth-child(5) b { background: #5b5cf0; }
+.url { font-size: 104px; font-weight: 700; color: #ef4f9a; margin: 40px 0; }
+.cta { font-size: 60px; line-height: 1.4; color: #fff; }
+.fine { font-size: 40px; color: #b5b2ca; line-height: 1.45; }
+.cards { width: 100%; display: flex; flex-direction: column; gap: 30px; }
+.card { background: rgba(255,255,255,.07); border-radius: 26px; padding: 30px 36px; text-align: left; }
+.card h3 { margin: 0 0 8px; font-size: 62px; color: #fff; font-weight: 700; } .card h3 span { font-size: .7em; color: #d9d6ea; margin-left: 14px; }
+.card .t { color: #ef4f9a; font-size: 36px; margin-bottom: 10px; }
+.card p { margin: 0; font-size: 40px; line-height: 1.45; color: #e3e1ee; } .card p.en { font-size: 32px; color: #a9a6c0; margin-top: 8px; }
+</style></head>
+<body><div style="position:absolute;opacity:0"><span style="font-family:Deva">हिंदी</span><span style="font-family:Deva;font-weight:700">हिंदी</span><span style="font-family:Comfortaa">a</span><b style="font-family:Comfortaa">a</b><span style="font-family:'Noto Sans CJK SC'">中文</span></div><div id="bg"></div><div id="s"></div>
+<script>
+const esc = (s) => String(s).replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+const logo = (c = '') => `<img class="logo ${c}" src="/img/logo.png">`;
+function fit(el, min = 26) { // shrink font until the scene fits the frame
+  const w = document.getElementById('w'); let f = parseFloat(getComputedStyle(el).fontSize);
+  while (w.offsetHeight > 1720 && f > min) { f -= 2; el.style.fontSize = f + 'px'; }
+}
+window.render = (sc, lang) => {
+  document.body.className = lang; const s = document.getElementById('s'); let h = '';
+  if (sc.t === 'hook') h = `${logo()}<div class="kicker">${esc(sc.kicker || '')}</div><div class="big ${sc.mid ? 'mid' : ''}">${sc.big}</div>${sc.sub ? `<div class="sub">${esc(sc.sub)}</div>` : ''}`;
+  if (sc.t === 'name') h = `${logo('small')}<div class="big mid">${sc.big}</div><div class="chips">${sc.chips.map(([c, x]) => `<span class="chip ${c}">${esc(x)}</span>`).join('')}</div><div class="quote" id="q">${esc(sc.quote)}${sc.en ? `<span class="en">${esc(sc.en)}</span>` : ''}</div>`;
+  if (sc.t === 'scores') h = `${logo()}<div class="big mid" style="margin-bottom:50px">${sc.big}</div><div class="pct pink">${sc.p1}</div><div class="pctl">${esc(sc.l1)}</div><div class="pct violet">${sc.p2}</div><div class="pctl">${esc(sc.l2)}</div>`;
+  if (sc.t === 'couple') h = `${logo('small')}<div class="chipcol">${sc.chips.map(([c, x]) => `<span class="chip ${c}">${esc(x)}</span>`).join('')}</div><div class="quote" id="q">${esc(sc.quote)}${sc.en ? `<span class="en">${esc(sc.en)}</span>` : ''}</div>`;
+  if (sc.t === 'list') h = `${logo()}<span class="chip ${sc.c}" style="font-size:46px">${esc(sc.chip)}</span><div class="sub" style="font-size:50px">${esc(sc.line)}</div><div class="names">${sc.names.map(esc).join('<br>')}</div>`;
+  if (sc.t === 'explain') h = `${logo('small')}<div class="title">${esc(sc.title)}</div><div class="steps" id="q">${sc.steps.map((x, i) => `<div class="step"><b>${i + 1}</b><span>${esc(x)}</span></div>`).join('')}</div>`;
+  if (sc.t === 'cards') h = `${logo('small')}<div class="cards" id="q">${sc.cards.map((c) => `<div class="card"><h3>${esc(c.n)}<span>${esc(c.local || '')}</span></h3><div class="t">${esc(c.t)}</div><p>${esc(c.p)}</p>${c.en ? `<p class="en">${esc(c.en)}</p>` : ''}</div>`).join('')}</div>`;
+  if (sc.t === 'cta') h = `${logo()}<div class="cta">${esc(sc.cta)}</div><div class="url">spasm.pro</div><div class="fine">${esc(sc.fine)}</div>`;
+  s.innerHTML = `<div id="w" style="display:flex;flex-direction:column;align-items:center;width:100%">${h}</div>`; const q = document.getElementById('q'); if (q) fit(q);
+};
+</script></body></html>
