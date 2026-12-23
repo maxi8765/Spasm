@@ -194,7 +194,7 @@ def make(page, sp, lang, outdir, music, tmp):
         off += durs[i - 1] - XF
         fc.append(f'[{last}][c{i}]xfade=transition=fade:duration={XF}:offset={off:.3f}[x{i}]'); last = f'x{i}'
     out = os.path.join(outdir, sp['id'] + ('' if lang == 'en' or sp.get('only') else f'-{lang}') + '.mp4')
-    args += ['-filter_complex', ';'.join(fc), '-map', f'[{last}]', '-map', f'{len(durs)}:a', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '23',
+    args += ['-filter_complex', ';'.join(fc), '-map', f'[{last}]', '-map', f'{len(durs)}:a', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '30', '-maxrate', '1500k', '-bufsize', '3000k',
              '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', '-shortest', out]
     subprocess.run(args, check=True)
     return out, total

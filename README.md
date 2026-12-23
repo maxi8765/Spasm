@@ -43,6 +43,10 @@ The site is an installable PWA, so it can be listed on Google Play as a Trusted 
 2. Copy the `assetlinks.json` PWABuilder produces into `public/.well-known/assetlinks.json` and push, so the app opens without a browser bar.
 3. Upload the `.aab` in Google Play Console (one-off US$25 developer fee). Store screenshots are in `public/img/screen-1.png` to `screen-4.png`, the icon is `public/img/icon-512.png`.
 
+## Promo videos
+
+`python3 scripts/promo_video.py --lang en,zh,hi --out promo_out` renders every promo clip with voiceover, music and a "What is SPASM?" card. English clips live in `public/promo/` and `public/promo/v2/`, Chinese in `public/promo/zh/`, Hindi in `public/promo/hi/`. Content is in `scripts/promo/specs.json` (rebuild with `node scripts/promo/specs.mjs`) and the translations in `scripts/promo/trans_zh.json` and `trans_hi.json`. Needs `pip install piper-tts playwright numpy`, ffmpeg, and the Piper voices listed at the top of the script in `~/voices`.
+
 ## Credits
 
 Nickname links from github.com/carltonnorthern/nicknames (Apache License 2.0), filtered to names in SPASM. Comfortaa font (SIL Open Font License).

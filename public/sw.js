@@ -1,5 +1,5 @@
 // Offline support: cache the shell and data files as they are used.
-const CACHE = 'spasm-v68';
+const CACHE = 'spasm-v69';
 const SHELL = ['/', '/index.html', '/css/app.css?r=67', '/js/app.js?r=68', '/js/engine.js?r=67', '/js/help.js?r=67', '/js/icons.js?r=67', '/js/share.js?r=67', '/js/i18n.js?r=67', '/js/tattoo.js?r=67',
   '/img/logo.png', '/fonts/comfortaa-latin-400-normal.woff2', '/fonts/comfortaa-latin-700-normal.woff2', '/img/icon-192.png?v=2', '/paper.html', '/data/names.json?v=7', '/data/tables.json?v=7'];
 self.addEventListener('install', (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())));
